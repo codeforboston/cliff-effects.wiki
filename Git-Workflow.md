@@ -32,7 +32,7 @@ First make an upstream remote to this repo. We'll call it 'cfb' here.
       1. `git rebase dev` if possible. If not:
       2. if you're sure you know what the consequences will be, `git merge dev`, otherwise:
       3. keep making changes and deal with merge conflicts when you're done or just re-do the work using this branch as a reference.
-   3. If your `git status` has now diverged from origin even though you were synced up before, just `git push --force`
+   3. AS LONG AS YOU HAVEN'T MADE A PR YET, if your `git status` has now diverged from origin even though you were synced up before, just `git push --force`
    4. Got to step 4.2 and do all that
 
 ## You Talkin' To Me?
