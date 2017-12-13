@@ -13,9 +13,8 @@ Never change the 'dev' branch in any way other than rebasing off of upstream. Do
 First make an upstream remote to this repo. We'll call it 'cfb' here.
 
 1. Checkout your dev branch
-2. `git fetch cfb dev`
-3. `git rebase cfb/dev`
-4. If starting a new feature/improvement:
+2. `git pull cfb dev`
+3. If starting a new feature/improvement:
    1. `git checkout -b new-branch`
    2. Make changes
    3. `git push -u origin new-branch`
@@ -26,14 +25,11 @@ First make an upstream remote to this repo. We'll call it 'cfb' here.
    8. EVEN IF YOU'RE GOING TO KEEP WORKING ON THIS FEATURE/CHANGE `git branch -d new-branch`
    9. `git push origin :new-branch` or, for >= v1.7.0, `git push origin --delete new-branch`
    10. Rinse and repeat
-5. If continuing work on and old feature/change:
+4. If continuing work on and old feature/change:
    1. `git checkout old-branch`
-   2. Update this branch too:
-      1. `git rebase dev` if possible. If not:
-      2. if you're sure you know what the consequences will be, `git merge dev`, otherwise:
-      3. keep making changes and deal with merge conflicts when you're done or just re-do the work using this branch as a reference.
+   2. Update this branch too with `git merge dev`
    3. AS LONG AS YOU HAVEN'T MADE A PR YET, if your `git status` has now diverged from origin even though you were synced up before, just `git push --force`
-   4. Got to step 4.2 and do all that
+   4. Got to step 3.2 and do all that
 
 ## You Talkin' To Me?
 
@@ -74,9 +70,8 @@ If you're worried about messing up, one absolutely surefire way to make sure tha
 ## Step 1: Sync Up
 
 1. Start from the dev branch with `git checkout dev`.
-2. Do `git fetch cfb dev`.
-3. Do `git rebase cfb/dev` or, if you're not comfortable with that, do `git merge cfb/dev`
-4. Do this pretty often to keep up with other changes that get made
+2. Do `git pull cfb dev`.
+4. Do this pretty often to keep up with other changes that get made.
 
 ## Step 2: Work on a New Feature/Improvement
 
@@ -85,9 +80,12 @@ If you're worried about messing up, one absolutely surefire way to make sure tha
 3. `push` your changes
 4. Repeat the last two until you're ready to make a pull request through github.
 5. Make a pull request through github.
-6. Realize that if, at any time, you make further changes on this branch and `push` them, those changes will also be included in the pull request. Unless you want to make changes to your pull request, don't touch this branch anymore, it's made of lava. On the other hand, if people review the pull request and ask you to make changes, come back to this branch, make them, and `push` them.
-7. VERY IMPORTANT: Go back to the 'dev' branch with `git checkout dev`
-8. Feel free to work on anything that doesn't need the changes you just made.
+6. If you get suggestions for changes:
+   1. Make those changes.
+   2. `git push` again. This will change your PR. NOTE: Unless you do want to make changes to your pull request, don't touch this branch anymore, it's made of lava.
+7. Otherwise/in the meantime:
+   1. **VERY IMPORTANT:** Go back to the 'dev' branch with `git checkout dev`
+   2. Feel free to check out new branches to work on anything that doesn't need the changes you just made.
 
 ## Step 3: Sync Up and Make Other Changes
 
@@ -97,8 +95,10 @@ If you're worried about messing up, one absolutely surefire way to make sure tha
 
 1. Do step 1 to update your 'dev' branch
 2. Delete your old branch EVEN IF YOU'RE GOING TO BE WORKING ON THE SAME FEATURE THAT THE BRANCH WAS FOR. If you want to keep working on the feature, you'll be able to make a new branch with the same exact name in just a moment.
-3. Do `git branch -d a-branch-name`
-4. Do `git push -u origin :a-branch-name`
+   1. Delete the local copy with `git branch -d a-branch-name`
+   2. Delete the remote branch either
+      - [through github](https://github.com/blog/1377-create-and-delete-branches)
+      - or from your terminal with `git push origin --delete a-branch-name` or, if you have an older version of git, `git push -u origin :a-branch-name`
 5. Make a new branch with whatever name you want, even the same name: `git checkout -b a-branch-name`. It's clean and fresh as new fallen snow and you can do whatever you want with it. Your 'origin' branch is the same - it's like it never existed.
 6. Carry on from Step 2, item 2.
 7. Rinse and repeat.
