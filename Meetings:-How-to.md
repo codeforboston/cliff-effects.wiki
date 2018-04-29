@@ -4,7 +4,7 @@ _Let's do this CfB thing!_
 <!-- Remember that non-visible notes can be taken this way -->
 
 ## It's Alive!
-This is a living document and an unrefined process. Contributions welcome!
+This is a living document and an unrefined process. Feedback and contributions welcome!
 
 ## But _Why_?
 Our goals are to:
