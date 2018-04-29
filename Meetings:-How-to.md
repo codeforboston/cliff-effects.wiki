@@ -15,7 +15,8 @@ Our goals are to:
 - **Renderer:** the person who draws up the whiteboard stuff.
 
 ## The Cage
-0. Before the meeting sometime, instigator goes over the github issues.
+0. Before the meeting the instigator goes over the github issues and PRs to familiarize themselves with the current situation.
+1. During announcements, instigator uses [our description](https://github.com/codeforboston/cliff-effects/wiki/CfB-Announcement) to introduce the project.
 1. Instigator asks the renderer to draw up the meeting template on the whiteboard.
 2. Instigator goes around asking each person if they would be willing to volunteer for a role that hasn't been filled yet to be the coming week's instigator, renderer, or alert system. First ask people who haven't volunteered most recently for that role.
 3. 'Check in' - instigator starts us off answering 1 or more of these questions themselves, then prompts the next person. Each person prompts the  next person.(_note: Don't take a deep dive into these. That can happen after this. This is just to get a general picture of the situation and understand enough to act on the information later_):
