@@ -1,4 +1,4 @@
-We use the linting tool eslint to make our code style more clear and consistent. Many issues can be automatically fixed by running `eslint --fix`, although some issues may need to be fixed by hand.
+We use the linting tool eslint to make our code style more clear and consistent. Many issues can be automatically fixed by running `npm run lint`, although some issues may need to be fixed by hand.
 
 To use eslint to _view_ current style issues, do one of the following:
 - Command line: with a branch derived from the current 'dev' branch checked out and all packages installed with `npm install`, run `npm run lint`. Warnings and errors for each file with issues should appear. Fix some issues, prioritizing errors.
