@@ -11,10 +11,20 @@ If this is all too much, just make your PR and we'll deal with the formatting la
 - Run `npm run lint`. Warnings and errors for each file with issues should appear. Feel free to fix some issues, prioritizing errors. If you do this, make a PR just for those linting fixes.
 
 ## Editor Linting Setup Instructions
-_If you do the setup right, code formatting issue and warning highlights should appear in whatever file you have open._
+
+### Goal
+If you do the setup right, code formatting issue and warning highlights should appear in whatever file you have open.
 
 ### Atom
 - With your editor's package manager, install the Atom package `linter-eslint` (including dependencies).
 
 ### VSCode
 - Click the install link on the [vscode-eslint package page](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), which will open the extension in VSCode and allow you to install it there.
+
+### Sublime Text
+You'll have to have Sublime Text's package manager installed (it may be installed already).
+1. Press shift+cmd+p to open the package manager.
+2. Type in 'install package' and select 'Package Control: Install Package'.
+3. Type in 'SublimeLinter 3' (SublimeLinter3? SublimeLinter?) and select it.
+4. Do steps 1 and 2 again and type in 'SublimeLinter-eslint' and select that.
+5. You should be ready to go.
