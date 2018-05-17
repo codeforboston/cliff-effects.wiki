@@ -1,5 +1,5 @@
 ## What's It All About?
-**tl;dr;** We're using eslint for consistent code appearance - `npm run lint`. If that means nothing to you, talk to one of us or just go ahead and make your PR with what you've got. If you understand what that means, please run that command before making a PR.
+**tl;dr;** We're using eslint for consistent code appearance - `npm run lint`. If that means nothing to you, talk to one of us or just go ahead and make your PR with what you've got. If you understand what that means, please fix your format before making a PR.
 
 People can write code differently sometimes - extra spaces here, one-liners there. Inconsistent formatting can be hard to read. There's a package called 'eslint' that you can add to your project that let's you set up rules for how things should look. There's some stuff it can automatically fix. **If you're up for it, please do `npm run lint` in your command line before you push to your forked branch to make a PR in order to fix any formatting inconsistencies.** For stuff it can't fix, it'll print a bunch of warnings so people can fix them by hand. Right now, we've got a heck of a lot of them, but in future it'll be useful for you to look at the ones you get and fix what you can.
 
