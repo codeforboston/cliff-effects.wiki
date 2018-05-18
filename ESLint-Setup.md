@@ -19,9 +19,11 @@ Run `npm run lint`. ESLint should automatically fix what it can fix. If it's wor
 If you do the setup right, code formatting issue and warning highlights should appear in whatever file you edit with hints on how to fix those problems.
 
 ### Atom
-<!-- I think more detailed instructions, like the ones for Sublime Text, may not go amiss. -->
-1. Open the package manager. 
-2. Install the package `linter-eslint` (including dependencies).
+1. Open settings with ctrl/cmd+comma
+2. Select "Install" in the sidebar to get to the "Install Packages" page
+3. Search for and install `linter-eslint`
+4. If any notifications pop up about installing dependencies, make sure to install those too. (This will probably happen a few times.)
+5. You should now see yellow and red underlines for ESLint errors and warnings in source files. You can also click on the button with error and warning counts in the bottom status bar, just to the right of the filename, to bring up a list.
 
 ### VSCode
 Click the install link on the [vscode-eslint package page](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), which will open the extension in VSCode and allow you to install it there.
