@@ -7,7 +7,7 @@ I've found this really helps me keep things clean and untangled when collaborati
 ## TL;DR For The Advanced Reader
 
 ### The shortest explanation possible
-Never change the 'dev' branch in any way other than rebasing off of upstream. Do everything in new branches, deleting those branches as they get accepted.
+Never change the 'dev' branch in any way other than pulling in upstream. Do everything in new branches, deleting those branches as they get accepted.
 
 ### Slightly longer short version
 First make an upstream remote to this repo. We'll call it 'cfb' here.
