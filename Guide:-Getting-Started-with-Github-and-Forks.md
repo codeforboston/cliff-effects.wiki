@@ -66,7 +66,11 @@ So the bummer about downloading your files to your computer is that the other co
 2. If you don't already have it open, open up your own account's cliff-effects repository. Make sure it's not the Code for Boston repository.
    1. Go to your profile (click on your user icon in the very top-right to see the menu item for it)
    2. Click on 'Repositories'
-   3. Click on the one called 'cliff-effects'. <!-- Insert pic of what top of own repo should look like -->
+   3. Click on the one called 'cliff-effects'.
+   4. You'll be able to tell it's your fork because it will have your username next to the words 'cliff-effects' at the top and it'll say it's a fork of 'codeforboston/cliff-effects'
+
+![How you can tell it's your repo](https://i.imgur.com/ci2N3Or.png)
+
 3. Near the top-right of your repository page should be a green button - 'Clone or download'. Click that. You have the option to use SSH or HTTPS. Use the one that you chose when you used git to authenticated with Github.  This is what it looks like to clone with HTTPS on knod's repo:
 
 ![Clone with HTTPS](https://i.imgur.com/51qETgz.png)
