@@ -4,11 +4,11 @@ This is a guide for people new to the world of git and Github. It tries to be pr
 
 Disclaimer: Many of the links in here are to guides that we didn't make. We can't do it all, people. At least, not all at once.
 
+**Tip:** Don't worry, if you break something, we can fix it. We have that power.
+
 ## Assumptions
 1. You know what your command line interface is
 2. You have a Github account
-
-**Tip:** Don't worry, if you break something, we can fix it. We have that power.
 
 **Tip:** If you have questions, ask them in the #cliff-effects-tech Slack channel.
 
