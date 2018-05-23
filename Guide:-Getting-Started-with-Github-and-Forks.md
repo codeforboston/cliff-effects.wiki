@@ -67,7 +67,10 @@ So the bummer about downloading your files to your computer is that the other co
    1. Go to your profile (click on your user icon in the very top-right to see the menu item for it)
    2. Click on 'Repositories'
    3. Click on the one called 'cliff-effects'. <!-- Insert pic of what top of own repo should look like -->
-3. Near the top-right of your repository page should be a green button - 'Clone or download'. Click that. You have the option to use SSH or HTTPS. Use the one that you chose when you used git to authenticated with Github. <!-- Show which ui corresponds with HTTPS since that's confusing -->
+3. Near the top-right of your repository page should be a green button - 'Clone or download'. Click that. You have the option to use SSH or HTTPS. Use the one that you chose when you used git to authenticated with Github.  This is what it looks like to clone with HTTPS on knod's repo:
+
+![Clone with HTTPS](https://i.imgur.com/Hi2OF4U.png)
+
 4. Once you've chosen SSH or HTTPS, click the 'copy' button. That'll automatically copy the right url for you to paste.
 5. Open Terminal and navigate to the folder in which you want to keep this project's folder. (Navigating in [Windows](http://www.watchingthenet.com/how-to-navigate-through-folders-when-using-windows-command-prompt.html) and [Mac](https://www.macworld.com/article/2042378/master-the-command-line-navigating-files-and-folders.html).) What we're about to do will make a folder there called 'cliff-effects'. The rest of this guide is going to assume you put it in your Desktop folder.
 6. Type exactly `git clone`, add a space at the end, and then paste the url that you copied from your Github repo. Hit 'enter'. You should get a message like this:
@@ -129,7 +132,10 @@ So that you can pull in our changes, you need to set up what I call a 'linked fo
 _Unless you delete your fork to start fresh, you won't have to do this again._
 
 1. Go to the [github/codeforboston/cliff-effects repo](https://github.com/codeforboston/cliff-effects).
-2. Near the top-right of that page should be a green button - 'Clone or download'. Click that. You have the option to use SSH or HTTPS. Use the one that you chose when you used git to authenticated with Github. <!-- Show which ui corresponds with HTTPS that's confusing -->
+2. Near the top-right of that page should be a green button - 'Clone or download'. Click that. You have the option to use SSH or HTTPS. Use the one that you chose when you used git to authenticated with Github. This is what it looks like to clone with HTTPS on knod's repo:
+
+![Clone with HTTPS](https://i.imgur.com/Hi2OF4U.png)
+
 3. Once you've chosen SSH or HTTPS, click the 'copy' button. That'll automatically copy the right url for you to paste.
 4. In the project's command prompt, paste exactly `git remote add upstream `, including the space at the end, then paste the url you just copied.
 5. Tap 'enter'
