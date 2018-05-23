@@ -25,10 +25,12 @@ Disclaimer: Many of the links in here are to guides that we didn't make. We can'
    4. Request that we add them to our code.
 
 ## Groundwork
-<!-- Insert image with repos as folders -->
+
 To simplify, Github is a folder on a computer somewhere. The codeforboston account is a folder in the Github folder and the cliff-effects repo is a folder inside of that one - github/codeforboston/cliff-effects. Your account is also a folder in the github folder. Your browser is a way for you to see the stuff in those folders. It just looks prettier than your desktop folders.
 
 Basically, we're going to copy the cliff-effects folder to different places so that we can make changes to files without messing up each others' work. It's a bit convoluted (for reasons), and there's a bit more to it - like how we link up those folders so we can sync them with each other - but we'll try to walk through that.
+
+There will be a picture of these folders lower down when you've got some more details.
 
 ## 1. Get Our Code for Yourself
 
@@ -110,6 +112,10 @@ So there's yet another kind of folder. It's in your local repository. This is li
 
 Right now, you have one of these branches already. Do `git remote` and you'll see a list of all the linked up names you have. Right now you should just see `origin`. That is name that git automatically gave to the link to _your_ Github repo - your fork - when you did `git clone`. If you want to see the url it points to, do `git remote -v`. We'll work with that later. You now have to set up a link to the CfB repo.
 
+### Digression 2 - Diagram of repo relationships
+![Repo Relations](https://docs.google.com/drawings/d/e/2PACX-1vTfFKRwzYNq5v-lYZX-gKSmD8cNx6sPzEgLLMp6vNvXRehAHXDzMqXOHNVuhObInpbCkzp8ttFfIGqS/pub?w=480&h=360)
+
+
 #### Why add this remote branch?
 
 Well, whenever your changes, or other people's changes, get accepted into the codeforboston/cliff-effects repo the contents of _our_ 'dev' folder will probably be changed. If you don't manually sync up with us, you won't see our changes and, worse, when you make further changes and then try to send them to us, they may end up conflicting with the changes we've already made. That's why it's important to keep up to date with us.
@@ -147,7 +153,7 @@ We suggest only ever doing this while in your own 'dev' branch because whatever 
 
 2. If you've got a good, clean, 'dev' branch that now exactly matches the CfB repo 'dev' branch, do `git push origin dev` to upload those changes to your online repository, your fork. This keeps your online repository in sync with everything else. We'll explain 'pushing' later.
 
-### Digression 2 - New Branches
+### Digression 3 - New Branches
 
 I'm going to remind you to think of branches as folders. When you make a new 'branch', what you're basically doing is making a copy of the current folder/branch you're in (for example, 'dev') and giving it a name. Each branch should be for a group of changes that are all related to each other. The name should be something to give people a useful hint about what that branch is for. If you're changing the color scheme of the site, you might call it 'colors'. We'll tell you the commands to do that lower down.
 
