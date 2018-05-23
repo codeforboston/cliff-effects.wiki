@@ -43,6 +43,9 @@ codeforboston/cliff-effects -> youraccount/cliff-effects
 ```
 
 ### 1. Forking our repo
+
+_Unless you delete your fork (which does happen sometimes to get a fresh start), you won't have to do this again._
+
 First we're going to copy the github.com/codeforboston/cliff-effects folder into your Github folder - your account. Let's call that account 'youraccount' from now on. That's the folder online where you'll send your changes so that we can see them before bringing them into the official project's code.
 
 Near the top-right of our repo page, there's a button that says 'Fork'. Click that. Now you'll have a new folder/repository in your github account that's also called 'cliff-effects' - github.com/youraccount/cliff-effects.
@@ -50,8 +53,6 @@ Near the top-right of our repo page, there's a button that says 'Fork'. Click th
 <img src="https://i.imgur.com/xdb4Zj8.png" alt="Github fork button">
 
 People will often call this your 'upstream' repository. Technically, 'upstream' is a more general term for any repository on the cloud, but that's the way things panned out. `¯\_(ツ)_/¯`
-
-Unless you delete your fork (which does happen sometimes to get a fresh start), you won't have to do this again.
 
 ### 2. Download the files to your computer
 
