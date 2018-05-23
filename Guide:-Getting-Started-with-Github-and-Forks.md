@@ -113,8 +113,8 @@ So there's yet another kind of folder. It's in your local repository. This is li
 Right now, you have one of these branches already. Do `git remote` and you'll see a list of all the linked up names you have. Right now you should just see `origin`. That is name that git automatically gave to the link to _your_ Github repo - your fork - when you did `git clone`. If you want to see the url it points to, do `git remote -v`. We'll work with that later. You now have to set up a link to the CfB repo.
 
 ### Digression 2 - Diagram of repo relationships
-![Repo Relations](https://docs.google.com/drawings/d/e/2PACX-1vTfFKRwzYNq5v-lYZX-gKSmD8cNx6sPzEgLLMp6vNvXRehAHXDzMqXOHNVuhObInpbCkzp8ttFfIGqS/pub?w=480&h=360)
 
+<div style={width:960px, height:500px}>![Repo Relations](https://docs.google.com/drawings/d/e/2PACX-1vTfFKRwzYNq5v-lYZX-gKSmD8cNx6sPzEgLLMp6vNvXRehAHXDzMqXOHNVuhObInpbCkzp8ttFfIGqS/pub?w=960&h=720)</div>
 
 #### Why add this remote branch?
 
