@@ -230,6 +230,12 @@ We'll try to get to that PR when we get a chance. If you get impatient, you can 
           |----> /bug-fix ------------------
 ```
 
+## More Resources
+
+For more details on how to keep your branches untangled as you make changes, check out our [git workflow wiki page](https://github.com/codeforboston/cliff-effects/wiki/Git-Workflow).
+
+For those moments when you've broken something, checkout http://ohshitgit.com/
+
 ## Review of Some Command Line Commands
 
 ### Exploring
