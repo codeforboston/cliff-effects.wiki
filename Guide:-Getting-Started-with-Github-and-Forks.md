@@ -47,7 +47,7 @@ First we're going to copy the github.com/codeforboston/cliff-effects folder into
 
 Near the top-right of our repo page, there's a button that says 'Fork'. Click that. Now you'll have a new folder/repository in your github account that's also called 'cliff-effects' - github.com/youraccount/cliff-effects.
 
-<img src="https://imgur.com/xdb4Zj8" alt="Github fork button">
+<img src="https://i.imgur.com/xdb4Zj8.png" alt="Github fork button">
 
 People will often call this your 'upstream' repository. Technically, 'upstream' is a more general term for any repository on the cloud, but that's the way things panned out. `¯\_(ツ)_/¯`
 
