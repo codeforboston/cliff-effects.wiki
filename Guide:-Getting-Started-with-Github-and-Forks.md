@@ -114,7 +114,7 @@ Right now, you have one of these branches already. Do `git remote` and you'll se
 
 ### Digression 2 - Diagram of repo relationships
 
-<div style={width:960px, height:500px}><img src="https://docs.google.com/drawings/d/e/2PACX-1vTfFKRwzYNq5v-lYZX-gKSmD8cNx6sPzEgLLMp6vNvXRehAHXDzMqXOHNVuhObInpbCkzp8ttFfIGqS/pub?w=960&amp;h=720"></div>
+<div height="260px" width="900px"><img src="https://docs.google.com/drawings/d/e/2PACX-1vTfFKRwzYNq5v-lYZX-gKSmD8cNx6sPzEgLLMp6vNvXRehAHXDzMqXOHNVuhObInpbCkzp8ttFfIGqS/pub?w=960&amp;h=720"></div>
 <!-- ![Repo Relations](https://docs.google.com/drawings/d/e/2PACX-1vTfFKRwzYNq5v-lYZX-gKSmD8cNx6sPzEgLLMp6vNvXRehAHXDzMqXOHNVuhObInpbCkzp8ttFfIGqS/pub?w=960&h=720) -->
 
 #### Why add this remote branch?
