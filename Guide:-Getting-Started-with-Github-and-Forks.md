@@ -5,7 +5,7 @@ This is a guide for people new to the world of git and Github. It tries to be pr
 Disclaimer: Many of the links in here are to guides that we didn't make. We can't do it all, people. At least, not all at once.
 
 <pre>
-<strong>Tip:</strong> Don't worry, if you break something, we can fix it. We have that power.
+<strong>Tip:</strong> Don't worry, if you break something we can fix it. We have that power.
 </pre>
 
 ## Assumptions
@@ -16,17 +16,24 @@ Disclaimer: Many of the links in here are to guides that we didn't make. We can'
 <strong>Tip:</strong> If you have questions, ask them in the #cliff-effects-tech Slack channel.
 </pre>
 
-## Summary
+## Summary/Table of Contents
 
-**To contribute to our code you need to be able to:**
-1. Get our code.
-   1. Make your own github copy of our repo (a fork).
-   2. Download a copy to your own computer (locally). It'll be linked to your fork in a way that I'll explain later.
-2. Deal with changes to code.
-   1. Be able to stay up-to-date with changes to the codeforboston folder.
-   2. Be able to make changes to the code.
-   3. Upload those changes.
-   4. Request that we add them to our code.
+### To contribute to our code you need to be able to:
+1. [Get our code](#1get-our-code-for-yourself).
+   1. [Make your own github copy of our repo](#11-forking-our-repo) (a fork).
+   2. [Download a copy to your own computer (locally)](#12-download-the-files-to-your-computer). It'll be linked to your fork in a way that I'll explain later.
+2. [Deal with changes to code](#2-set-up-for-managing-code-changes).
+   1. [Be able to stay up-to-date with changes to our code - the codeforboston repository](#21-keeping-in-sync-with-codeforbostoncliff-effects-changes).
+   2. [Be able to make and 'save' changes to the code](#22-make-and-'save'-changes-locally).
+   3. [Upload those changes](#22-upload-those-changes-so-you-can-ask-us-to-use-them).
+   4. [Request that we add them to our code](#23-getting-us-to-take-in-those-changes-with-a-PR).
+
+### Misc info
+1. [A bare-bones guide to git branch collaboration workflow](https://github.com/codeforboston/cliff-effects/wiki/Guide:-Git-Workflow)
+2. [Diagram of basic code-changing workflow](more-accurate-diagram-of-working-workflow)
+3. [Intro to Branches](#digression-1---branches)
+4. [New Branches](#digression-2---new-branches)
+5. [How all the repos relate to one another after you've set up](#digression-2---diagram-of-repo-relationships-now).
 
 ## Groundwork
 
