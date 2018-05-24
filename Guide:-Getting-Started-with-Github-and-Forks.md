@@ -29,10 +29,10 @@ Disclaimer: Many of the links in here are to guides that we didn't make. We can'
    4. [Request that we add them to our code](#23-getting-us-to-take-in-those-changes-with-a-pr).
 
 ## Informational Sections and Links
-1. [A bare-bones guide to git branch collaboration workflow](https://github.com/codeforboston/cliff-effects/wiki/Guide:-Git-Workflow)
+1. [A bare-bones guide to git collaboration branch workflow](https://github.com/codeforboston/cliff-effects/wiki/Guide:-Git-Workflow)
 2. [Diagram of basic code-changing workflow](#more-accurate-diagram-of-working-workflow)
-3. [Intro to Branches](#digression-1---branches)
-4. [New Branches](#digression-3---new-branches)
+3. [Intro to branches](#digression-1---branches)
+4. [New branches](#digression-3---new-branches)
 5. [How all the repos relate to one another after you've set up](#digression-2---diagram-of-repo-relationships-now).
 
 ## Groundwork
