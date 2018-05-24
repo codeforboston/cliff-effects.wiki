@@ -4,17 +4,17 @@ This is a guide for people new to the world of git and Github. It tries to be pr
 
 Disclaimer: Many of the links in here are to guides that we didn't make. We can't do it all, people. At least, not all at once.
 
-```
+<pre>
 <strong>Tip:</strong> Don't worry, if you break something, we can fix it. We have that power.
-```
+</pre>
 
 ## Assumptions
 1. You know what your command line interface is
 2. You have a Github account
 
-```
+<pre>
 <strong>Tip:</strong> If you have questions, ask them in the #cliff-effects-tech Slack channel.
-```
+</pre>
 
 ## Summary
 
@@ -88,7 +88,7 @@ remote: Counting objects: 10, done.
 remote: Compressing objects: 100% (8/8), done.
 remove: Total 10 (delta 1), reused 10 (delta 1)
 Unpacking objects: 100% (10/10), done.
-```
+</pre>
 7. Navigate into that cliff-effects project folder by typing `cd cliff-effects` and hitting 'enter'.
 
 At this point you can follow the setup instructions to be able to see the project in the browser. <!-- Add link to page on setting up with `npm install`, etc. Every time you download our code fresh, you need to do `npm install`. -->
@@ -107,9 +107,9 @@ When you forked our repo, you copied those branches/folders too. You can see the
 
 You're going to be jumping around in different branch-type folders a lot so that your changes don't get tangled with other people's changes, though, so it'd be good to be able to easily see which branch you're currently in. When your command line is navigated into the Desktop/cliff-effects folder, you can type `git branch` to see which branch/folder you're in. Right now you'll only have the branch 'dev'. You can tell what branch you're in because it'll be colored green and have a star to the left of its name.
 
-```
+<pre>
 <strong>Tip:</strong> Never edit or change files or folders while you're in the 'dev' branch.
-```
+</pre>
 
 ## 2. Set Up for Managing code changes
 
@@ -167,17 +167,17 @@ upstream
 
 _You will need to do this every time you want to work on a new set of changes._
 
-```
+<pre>
 <strong>Tip:</strong> Always do `git checkout dev` before this next part to make sure you're on the 'dev' branch (in our terms - in the 'dev' folder).
-```
+</pre>
 
 1. Now whenever you want to get changes from the codeforboston/cliff-effects/dev branch, do:
    1. `git fetch upstream dev`. That downloads the changes into a folder called 'dev' in your 'upstream' 'linked folder'.
    2. `git merge upstream/dev`. Whatever branch you're in, git will try to combine the changes in the 'upstream/dev' folder with the ones you've made in the branch. If you haven't made any changes in the branch, there isn't any chance of any problems. If you do have problems, feel free to post about it in the #cliff-effects-tech Slack channel or to talk to one of us.
 
-```
+<pre>
 <strong>Tip:</strong> You can combine those commands into one command by just doing `git pull upstream dev`.
-```
+</pre>
 
 We suggest only ever doing this while in your own 'dev' branch because whatever changes you've made in a different branch may conflict with our changes and then it'll be a bit of a mess for you to work out.
 
@@ -197,22 +197,22 @@ Keep the changes in a branch focused on one topic at a time.
 
 _You will need to do this every time you want to make changes._
 
-```
+<pre>
 <strong>Tip:</strong> 'Save' early and often. It helps make sure that if you break your code, you can go back to working code.
-```
+</pre>
 
 We're going to pretend that you're going to call your new branch 'good-branch-name'.
 1. To make sure you're on the 'dev' branch, do `git checkout dev`
 2. Make a new branch with `git checkout -b good-branch-name`
 3. Edit files and save them the regular way.
 
-```
+<pre>
 <strong>Tip:</strong> To see what files you've changed, do `git status`. This will let you see the right filepath to use later, too.
-```
+</pre>
 
-```
+<pre>
 <strong>Tip:</strong> To see all the specific changes you've made, do `git diff`.
-```
+</pre>
   
 4. `git add`: When you've got a group of edits that go together (for example, you've updated one color), do `git add file/path/file-name.whatever` for each file that you want to add. See the tips above for getting the correct file names.
 5. `git commit`: This truly saves your changes. If you mess up in the future, you can go back to any past commit that wasn't messed up. It's like the ultimate 'undo' button.
