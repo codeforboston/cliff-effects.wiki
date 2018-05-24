@@ -111,6 +111,9 @@ cfb/cliff-effects <----- youraccount/cliff-effects
        --> Desktop/cliff-effects --
 ```
 
+#### The Full Picture
+![Full picture of our code to yours](https://docs.google.com/drawings/d/e/2PACX-1vReHyOaWFzFg9NheE5jw-9LWyGi5TzG2F6TQ3-kHMPg52KfTtWuA9pGzp8zlG6JGTdxNOqKKT8PIZ91/pub?w=961&h=626)
+
 ### 1. Keeping in sync with codeforboston/cliff-effects changes
 
 _The only branches/folders anywhere you need to worry about for this step are called 'dev'._
@@ -247,9 +250,6 @@ We'll try to get to that PR when we get a chance. If you get impatient, you can 
           |----> /dev                      |
           |----> /bug-fix ------------------
 ```
-
-## The Full Picture
-![Full picture of our code to yours](https://docs.google.com/drawings/d/e/2PACX-1vReHyOaWFzFg9NheE5jw-9LWyGi5TzG2F6TQ3-kHMPg52KfTtWuA9pGzp8zlG6JGTdxNOqKKT8PIZ91/pub?w=961&h=626)
 
 ## More Resources
 
