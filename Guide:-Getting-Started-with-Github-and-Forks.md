@@ -42,7 +42,7 @@ codeforboston/cliff-effects -> youraccount/cliff-effects
                                Desktop/cliff-effects
 ```
 
-### 1. Forking our repo
+### 1.1 Forking our repo
 
 _Unless you delete your fork (which does happen sometimes to get a fresh start), you won't have to do this again._
 
@@ -54,7 +54,7 @@ Near the top-right of our repo page, there's a button that says 'Fork'. Click th
 
 People will often call this your 'upstream' repository. Technically, 'upstream' is a more general term for any repository on the cloud, but that's the way things panned out. `¯\_(ツ)_/¯`
 
-### 2. Download the files to your computer
+### 1.2 Download the files to your computer
 
 _Unless you delete your fork to start fresh, you won't have to do this again._
 
@@ -95,7 +95,7 @@ If you do delete your fork, we strongly suggest deleting this folder. If you can
 The full picture of our code to yours
 ![Full picture of our code to yours](https://docs.google.com/drawings/d/e/2PACX-1vReHyOaWFzFg9NheE5jw-9LWyGi5TzG2F6TQ3-kHMPg52KfTtWuA9pGzp8zlG6JGTdxNOqKKT8PIZ91/pub?w=961&h=626)
 
-### Digression 1 - Branches
+## Digression 1 - Branches
 
 So we've talked about how everything's folders, and now there's yet another layer of folders. These are what git calls your 'branches'. Every repo contains these 'branches'. You can see what folders/branches the codeforboston/cliff-effects repo has in it by going to that repo's page and clicking on the drop-down menu above the folders view with the words 'Branch: dev' on it. We should have, at the very least, 'dev', 'gh-pages', and 'master'.
 
@@ -105,8 +105,12 @@ You're going to be jumping around in different branch-type folders a lot so that
 
 **Tip:** Never edit or change files or folders while you're in the 'dev' branch.
 
-## 2. Manage code changes
+## 2. Set Up for Managing code changes
 
+### The bare bones
+[(A more bare-bones guide to the workflow, in case you're already set up and already know the basics)](https://github.com/codeforboston/cliff-effects/wiki/Guide:-Git-Workflow)
+
+### The workflow
 The workflow from now on is different. A very simple representation:
 ```
 cfb/cliff-effects <----- youraccount/cliff-effects
@@ -115,7 +119,7 @@ cfb/cliff-effects <----- youraccount/cliff-effects
        --> Desktop/cliff-effects --
 ```
 
-### 1. Keeping in sync with codeforboston/cliff-effects changes
+### 2.1 Keeping in sync with codeforboston/cliff-effects changes
 
 _The only branches/folders anywhere you need to worry about for this step are called 'dev'._
 
@@ -125,7 +129,7 @@ So there's yet another kind of folder. It's in your local repository. This is li
 
 Right now, you have one of these branches already. Do `git remote` and you'll see a list of all the linked up names you have. Right now you should just see `origin`. That is name that git automatically gave to the link to _your_ Github repo - your fork - when you did `git clone`. If you want to see the url it points to, do `git remote -v`. We'll work with that later. You now have to set up a link to the CfB repo.
 
-### Digression 2 - Diagram of repo relationships
+## Digression 2 - Diagram of repo relationships
 
 <div><img src="https://docs.google.com/drawings/d/e/2PACX-1vTfFKRwzYNq5v-lYZX-gKSmD8cNx6sPzEgLLMp6vNvXRehAHXDzMqXOHNVuhObInpbCkzp8ttFfIGqS/pub?w=960&amp;h=720"></div>
 
@@ -135,7 +139,7 @@ Well, whenever your changes, or other people's changes, get accepted into the co
 
 So that you can pull in our changes, you need to set up what I call a 'linked folder'. I think I'm the only one that calls it that, though. It's like `origin`, but it'll be pointed at the github.com/codeforboston/cliff-effects folder. You can name it whatever you want, but I'm going to name it 'upstream' and that's how I'll talk about it from now on.
 
-#### 1.1 Set up the link to our repo
+#### 2.1.1 Set up the link to our repo
 
 _Unless you delete your fork to start fresh, you won't have to do this again._
 
@@ -153,7 +157,7 @@ origin
 upstream
 ```
 
-#### 1.2 Download changes from the CfB repo
+#### 2.1.2 Download changes from the CfB repo
 
 _You will need to do this every time you want to work on a new set of changes._
 
@@ -169,7 +173,7 @@ We suggest only ever doing this while in your own 'dev' branch because whatever 
 
 2. If you've got a good, clean, 'dev' branch that now exactly matches the CfB repo 'dev' branch, do `git push origin dev` to upload those changes to your online repository, your fork. This keeps your online repository in sync with everything else. We'll explain 'pushing' later.
 
-### Digression 3 - New Branches
+## Digression 3 - New Branches
 
 I'm going to remind you to think of branches as folders. When you make a new 'branch', what you're basically doing is making a copy of the current folder/branch you're in (for example, 'dev') and giving it a name. Each branch should be for a group of changes that are all related to each other. The name should be something to give people a useful hint about what that branch is for. If you're changing the color scheme of the site, you might call it 'colors'. We'll tell you the commands to do that lower down.
 
@@ -179,9 +183,7 @@ If you do want to work on graph changes, do `git checkout dev` and _then_ do `gi
 
 Keep the changes in a branch focused on one topic at a time.
 
-### 2. Your Edits
-
-#### 2.1 Make and 'save' changes locally
+### 2.2 Make and 'save' changes locally
 
 _You will need to do this every time you want to make changes._
 
@@ -204,7 +206,7 @@ We're going to pretend that you're going to call your new branch 'good-branch-na
    4. When you're done, hit 'esc', then type in `:wq` and hit 'enter'.
 6. Do `git status` again to make sure that you got all the files you needed. None of those files should show up anymore.
 
-#### 2.2 Upload those changes so you can ask us to use them
+### 2.2 Upload those changes so you can ask us to use them
 
 _You will need to do this every time you want upload changes._
 
@@ -213,7 +215,7 @@ Uploading is called 'pushing' in git. Why would they call it something so strang
 1. If this is the first time you're pushing this branch and its changes to your fork, do `git push -u origin good-branch-name`. This pushes your changes, but `-u` hooks up this branch to remotely track the branch/folder on your online repository. It's useful for reasons, one of which is item #2 here.
 2. If this isn't the first time, just do `git push`.
 
-#### 2.3 Getting us to take in those changes (with a PR)
+### 2.3 Getting us to take in those changes (with a PR)
 
 This here is purely a Github thing. It's called a **PR**, or 'pull request'. You're requesting that we pull your changes into our 'dev' branch. That is, you're politely, through Github, asking us to go to our 'dev' branch and do `git pull your-repo good-branch-name`.
 
@@ -254,7 +256,7 @@ We'll try to get to that PR when we get a chance. If you get impatient, you can 
 
 ## More Resources
 
-For more details on how to keep your branches untangled as you make changes, check out our [git workflow wiki page](https://github.com/codeforboston/cliff-effects/wiki/Git-Workflow).
+For a basic guide on how to keep your branches untangled as you make changes, check out our [git workflow wiki page](https://github.com/codeforboston/cliff-effects/wiki/Git-Workflow).
 
 For those moments when you've broken something, checkout http://ohshitgit.com/
 
