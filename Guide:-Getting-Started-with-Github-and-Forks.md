@@ -82,13 +82,15 @@ So the bummer about downloading your files to your computer is that the other co
 4. Once you've chosen SSH or HTTPS, click the 'copy' button. That'll automatically copy the right url for you to paste.
 5. Open Terminal and navigate to the folder in which you want to keep this project's folder. (Navigating in [Windows](http://www.watchingthenet.com/how-to-navigate-through-folders-when-using-windows-command-prompt.html) and [Mac](https://www.macworld.com/article/2042378/master-the-command-line-navigating-files-and-folders.html).) What we're about to do will make a folder there called 'cliff-effects'. The rest of this guide is going to assume you put it in your Desktop folder.
 6. Type exactly `git clone`, add a space at the end, and then paste the url that you copied from your Github repo. Hit 'enter'. You should get a message like this:
+
 ```
 Cloning into `cliff-effects`...
 remote: Counting objects: 10, done.
 remote: Compressing objects: 100% (8/8), done.
 remove: Total 10 (delta 1), reused 10 (delta 1)
 Unpacking objects: 100% (10/10), done.
-</pre>
+```
+
 7. Navigate into that cliff-effects project folder by typing `cd cliff-effects` and hitting 'enter'.
 
 At this point you can follow the setup instructions to be able to see the project in the browser. <!-- Add link to page on setting up with `npm install`, etc. Every time you download our code fresh, you need to do `npm install`. -->
@@ -168,7 +170,8 @@ upstream
 _You will need to do this every time you want to work on a new set of changes._
 
 <pre>
-<strong>Tip:</strong> Always do `git checkout dev` before this next part to make sure you're on the 'dev' branch (in our terms - in the 'dev' folder).
+<strong>Tip:</strong> Always do `git checkout dev` before this next part to make sure
+you're on the 'dev' branch (in our terms - in the 'dev' folder).
 </pre>
 
 1. Now whenever you want to get changes from the codeforboston/cliff-effects/dev branch, do:
@@ -176,7 +179,8 @@ _You will need to do this every time you want to work on a new set of changes._
    2. `git merge upstream/dev`. Whatever branch you're in, git will try to combine the changes in the 'upstream/dev' folder with the ones you've made in the branch. If you haven't made any changes in the branch, there isn't any chance of any problems. If you do have problems, feel free to post about it in the #cliff-effects-tech Slack channel or to talk to one of us.
 
 <pre>
-<strong>Tip:</strong> You can combine those commands into one command by just doing `git pull upstream dev`.
+<strong>Tip:</strong> You can combine those commands into one command by just doing
+`git pull upstream dev`.
 </pre>
 
 We suggest only ever doing this while in your own 'dev' branch because whatever changes you've made in a different branch may conflict with our changes and then it'll be a bit of a mess for you to work out.
@@ -198,7 +202,8 @@ Keep the changes in a branch focused on one topic at a time.
 _You will need to do this every time you want to make changes._
 
 <pre>
-<strong>Tip:</strong> 'Save' early and often. It helps make sure that if you break your code, you can go back to working code.
+<strong>Tip:</strong> 'Save' early and often. It helps make sure that if you break your code,
+you can go back to working code.
 </pre>
 
 We're going to pretend that you're going to call your new branch 'good-branch-name'.
@@ -207,7 +212,8 @@ We're going to pretend that you're going to call your new branch 'good-branch-na
 3. Edit files and save them the regular way.
 
 <pre>
-<strong>Tip:</strong> To see what files you've changed, do `git status`. This will let you see the right filepath to use later, too.
+<strong>Tip:</strong> To see what files you've changed, do `git status`. This will let you see
+the right filepath to use later, too.
 </pre>
 
 <pre>
