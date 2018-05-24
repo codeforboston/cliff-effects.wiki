@@ -248,6 +248,9 @@ We'll try to get to that PR when we get a chance. If you get impatient, you can 
           |----> /bug-fix ------------------
 ```
 
+## The Full Picture
+![Full picture of our code to yours](https://docs.google.com/drawings/d/e/2PACX-1vReHyOaWFzFg9NheE5jw-9LWyGi5TzG2F6TQ3-kHMPg52KfTtWuA9pGzp8zlG6JGTdxNOqKKT8PIZ91/pub?w=961&h=626)
+
 ## More Resources
 
 For more details on how to keep your branches untangled as you make changes, check out our [git workflow wiki page](https://github.com/codeforboston/cliff-effects/wiki/Git-Workflow).
