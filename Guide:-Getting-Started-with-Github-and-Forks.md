@@ -91,6 +91,10 @@ At this point you can follow the setup instructions to be able to see the projec
 
 If you do delete your fork, we strongly suggest deleting this folder. If you can't stand deleting it, rename it, move it, or in some way keep it from getting confused with the new folder you create.
 
+#### Visual Summary
+The full picture of our code to yours
+![Full picture of our code to yours](https://docs.google.com/drawings/d/e/2PACX-1vReHyOaWFzFg9NheE5jw-9LWyGi5TzG2F6TQ3-kHMPg52KfTtWuA9pGzp8zlG6JGTdxNOqKKT8PIZ91/pub?w=961&h=626)
+
 ### Digression 1 - Branches
 
 So we've talked about how everything's folders, and now there's yet another layer of folders. These are what git calls your 'branches'. Every repo contains these 'branches'. You can see what folders/branches the codeforboston/cliff-effects repo has in it by going to that repo's page and clicking on the drop-down menu above the folders view with the words 'Branch: dev' on it. We should have, at the very least, 'dev', 'gh-pages', and 'master'.
@@ -110,9 +114,6 @@ cfb/cliff-effects <----- youraccount/cliff-effects
        |                           |
        --> Desktop/cliff-effects --
 ```
-
-#### The Full Picture
-![Full picture of our code to yours](https://docs.google.com/drawings/d/e/2PACX-1vReHyOaWFzFg9NheE5jw-9LWyGi5TzG2F6TQ3-kHMPg52KfTtWuA9pGzp8zlG6JGTdxNOqKKT8PIZ91/pub?w=961&h=626)
 
 ### 1. Keeping in sync with codeforboston/cliff-effects changes
 
