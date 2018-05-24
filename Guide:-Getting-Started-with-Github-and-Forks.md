@@ -282,7 +282,7 @@ For a basic guide on how to keep your branches untangled as you make changes, ch
 
 For those moments when you've broken something, checkout http://ohshitgit.com/
 
-## Review of Some Command Line Commands
+## Review of Some Git-related Command Line Commands
 
 ### Exploring
 
