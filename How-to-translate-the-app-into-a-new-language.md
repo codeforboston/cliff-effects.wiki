@@ -1,6 +1,6 @@
 ### Thanks for helping with our localization project. Follow these instructions to contribute a new translation:
 
-0. If you haven't yet, make sure to fork the project on GitHub and get it set up locally on your computer (instructions to be linked here soon).
+0. If you haven't yet, make sure to fork the project on GitHub and get it set up locally on your computer (see: [Getting Started with Github and Forks](https://github.com/codeforboston/cliff-effects/wiki/Guide:-Getting-Started-with-Github-and-Forks)).
 1. Find the two-letter code for the language you want to translate into on this page: [ISO 639-1 codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
 2. In `src/localization/`, make a copy of `en.js` called `[your language code].js` (for example, if you're translating into German, it would be `de.js`).
 3. At the top of your new file, change 'English' to the name of your language (_in that language_, for example 'Deutsch', not 'German'). Also change 'en' to the two-letter code for your language.
