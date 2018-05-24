@@ -113,7 +113,7 @@ You're going to be jumping around in different branch-type folders a lot so that
 <strong>Tip:</strong> Never edit or change files or folders while you're in the 'dev' branch.
 </pre>
 
-## 2. Set Up for Managing code changes
+## 2. Set Up for Managing Code Changes
 
 ### The bare bones
 [(A more bare-bones guide to the workflow, in case you're already set up and already know the basics)](https://github.com/codeforboston/cliff-effects/wiki/Guide:-Git-Workflow)
