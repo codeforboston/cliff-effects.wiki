@@ -160,7 +160,7 @@ _Unless you delete your fork to start fresh, you won't have to do this again._
 ![Clone with HTTPS](https://i.imgur.com/51qETgz.png)
 
 3. Once you've chosen SSH or HTTPS, click the 'copy' button. That'll automatically copy the right url for you to paste.
-4. In the project's command prompt, paste exactly `git remote add upstream `, including the space at the end, then paste the url you just copied.
+4. In the project's command prompt, type exactly `git remote add upstream`, add a space at the end, then paste the url you just copied.
 5. Tap 'enter'
 6. Do `git remote`. You should see:
 ```
