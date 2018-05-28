@@ -36,5 +36,10 @@ You'll have to have Sublime Text's package manager installed (it may be installe
 4. Do steps 1 and 2 again and type in 'SublimeLinter-eslint' and select that.
 5. You should be ready to go.
 
+## Running lint for an individual file
+You may want to run lint on an individual file or directory, particularly after making changes.  npm run lint runs for all files.  To run for a directory or individual file, run the following command from your top level directory:
+    eslint <name or directory specification>
+For example, to lint all files in src\test\forms directory: eslint src\test\forms
+
 ## TODO
 We want to slowly work on fixing all the linting problems. If you're up for helping with that, pick a file that has warnings or errors in it (prioritizing errors over warnings), `checkout` a branch just for it, fix the problems, and make a PR with those changes.
