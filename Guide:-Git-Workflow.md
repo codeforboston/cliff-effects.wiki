@@ -12,24 +12,23 @@ Never change the 'dev' branch in any way other than pulling in upstream. Do ever
 ### Slightly longer short version
 First make an upstream remote to this repo. We'll call it 'cfb' here.
 
-1. Checkout your dev branch
+1. `git checkout dev`
 2. `git pull cfb dev`
-3. If starting a new feature/improvement:
+3. If contributing a new feature/improvement:
    1. `git checkout -b new-branch`
-   2. Make changes
-   3. `git push -u origin new-branch`
-   4. Github pull request to whatever cfb branch is appropriate
-   5. `git checkout dev`
-   6. Don't touch 'new-branch' unless you want to change what's on the pull request
-   7. Pull request is merged
-   8. EVEN IF YOU'RE GOING TO KEEP WORKING ON THIS FEATURE/CHANGE `git branch -d new-branch`
-   9. `git push origin :new-branch` or, for >= v1.7.0, `git push origin --delete new-branch`
-   10. Rinse and repeat
-4. If continuing work on and old feature/change:
+   2. Make changes then `add` and `commit` them.
+   3. `git push -u origin new-branch` the first time, `git push` thereafter
+   4. Rinse and repeat 3.2 and 3.3 as you wish.
+   5. When ready, go to Github and make a PR to whatever cfb branch is appropriate (usually 'dev').
+   6. _By the way, if you want to work on other files, do steps #1 to #3.4 over again with a different branch name. Don't touch this 'new-branch' unless you specifically want to change the PR._
+   7. Wait till your PR is accepted or rejected, then
+   8. `git branch -d new-branch`
+   9. `git push origin :new-branch` or, for git >= v1.7.0, `git push origin --delete new-branch`.
+4. If continuing work on and old feature/change branch:
    1. `git checkout old-branch`
-   2. Update this branch too with `git merge dev`
+   2. Update this branch too with `git pull cfb dev`.
    3. AS LONG AS YOU HAVEN'T MADE A PR YET, if your `git status` has now diverged from origin even though you were synced up before, just `git push --force`
-   4. Got to step 3.2 and do all that
+   4. Got to step 3.2 and do all that.
 
 ## You Talkin' To Me?
 
@@ -39,15 +38,15 @@ This lower section is written with less experienced git'ers in mind, so it will 
 
 This assumes that you know:
 - How to use your terminal/command line
-- How to fork a github repo
-- How to `clone` that forked github repo onto your local machine and then interact with that clone
+- How to fork a Github repo
+- How to `clone` that forked Github repo onto your local machine and then interact with that clone
 - What a branch is
 - What a remote repo is
 - What your origin remote is
-- `add` your changes
-- `commit` your changes
-- `push` to a remote branch
-- Make a pull request through github
+- What `add`ing your changes is about
+- What `commit`ing your changes is about
+- What `push`ing to a remote branch is about
+- How to make a pull request through Github
 
 If you don't know those things, feel free to message one of us and we can help get you where you need to be. Alternatively, you can google around for a while. There are a lot of resources out there about git. In future, we'll try to add some useful resources and tutorials to this page.
 
