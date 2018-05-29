@@ -5,6 +5,7 @@ Hi, I'm ___ and I'm working with Cliff Effects. A cliff effect goes something li
 - ~strengthening our architecture~
 - ~checking our understanding of policy~
 - **building robust tests**
+- **translators for localizing the app (esp. Spanish, French, Haitian Creole, Vietnamese)**
 
 We're looking for:
 - **designers**
