@@ -5,7 +5,7 @@ Hi, I'm ___. I'm with Cliff Effects. A cliff effect can happen when you're getti
 - ~strengthening our architecture~
 - ~checking our understanding of policy~
 - **building robust tests**
-- **translators for localizing the app (esp. Spanish, French, Haitian Creole, Vietnamese)**
+- **translators for localizing the app (esp. Spanish, French, Haitian Creole, Vietnamese, Portuguese)**
 
 We're looking for:
 - **designers**
