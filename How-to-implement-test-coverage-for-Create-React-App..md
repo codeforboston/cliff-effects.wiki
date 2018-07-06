@@ -1,4 +1,3 @@
-Different ways to implement test coverage for Create React App
 <br/>Currently, The cliff-effects group is in favor of option number 2.
 1) Change package.json test script completely. [#634](https://github.com/codeforboston/cliff-effects/pull/634)
 ```javascript
