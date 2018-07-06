@@ -1,7 +1,7 @@
 Setting code coverage up on a create react app:
 
 ### Actual Coding Changes/Decisions
-[Different options for implementing code coverage for Create React App or Jest](https://github.com/codeforboston/cliff-effects/wiki/How-to-implement-test-coverage-for-Create-React-App)
+[Different options for implementing code coverage for Create React App or Jest](https://github.com/codeforboston/cliff-effects/wiki/Options-for-implementing-test-coverage,-CreateReactApp.)
 
 ### Overview 
 1) Basically jest and create-react-app require `--coverage` flag to provide code coverage.
