@@ -9,5 +9,6 @@ Setting code coverage up on a create react app:
 
 
 ### Trouble Shooting 
-Source Document, code coverage from create react app docs, [link1](https://github.com/facebook/create-react-app/blob/master/packages/react-scripts/template/README.md#coverage-reporting)
-<br/>Issue with npm test: use yarn test instead of npm test if you did yarn install, [link2](https://github.com/facebook/create-react-app/issues/1363)
+1) Source Document, code coverage from create react app docs, [link1](https://github.com/facebook/create-react-app/blob/master/packages/react-scripts/template/README.md#coverage-reporting)
+2) Issue with npm test: use yarn test instead of npm test if you did yarn install, [link2](https://github.com/facebook/create-react-app/issues/1363)
+3) **Note:** `--coverage` causes an npm fail if a test is failing in the test suite.
