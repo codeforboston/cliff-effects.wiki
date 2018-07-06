@@ -13,22 +13,24 @@ Running codecov after the files have been written to the coverage folder, sends 
 1) Test script left intact in the package.json. 
 
 **Cons:**
-1) If a developer wants to know the current line coverage for the application they have to run the command: 
+1) If a developer wants to know the current line coverage for the application, run the command: 
 <br/>`npm run test -- --coverage` in their terminal
-2) Clutters the .travis.yml file to have command `npm run test -- --coverage` instead of `npm run test`
+2) Clutters the .travis.yml file to have command 
+<br/>`npm run test -- --coverage` instead of `npm run test`
 
 #### Implementation 2) Add `"coverage"` script to the package.json: 
 **Pros:**
 1) Test script intact in the package.json. 
-2) If a developer wants to know the current line coverage for the application: `npm run coverage`. 
+2) If a developer wants to know the current line coverage for the application: 
+<br/>`npm run coverage`. 
 
 **Cons:**
-1) Clutters the .travis.yml file to have command `npm run test -- --coverage` instead of `npm run test`
+1) Clutters the .travis.yml file to have command 
+<br/>`npm run test -- --coverage` instead of `npm run test`
 2) `.travis.yml` could `npm run coverage` but I feel, that is against convention; 
 <br/>someone may cleanup and delete the coverage script.
 
-
-#### Implementation 3) `package.json`: `"test": "react-scripts test -- --coverage",`
+#### Implementation 3)`package.json`:`"test":"react-scripts test -- --coverage",`
 **Pros:**
 1) `.travis.yml` only needs to perform `npm run test`
 2) Line coverage shown every time npm run test is used. 
