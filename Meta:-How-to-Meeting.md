@@ -1,4 +1,4 @@
-# How to Hold a Meeting
+# One Way to Hold a Meeting
 _Let's do this CfB thing!_
 
 <!-- Remember that non-visible notes can be taken this way -->
