@@ -8,61 +8,75 @@ This is a living document and an unrefined process. Feedback and contributions w
 
 ## But _Why_?
 Our goals are to:
-1. Empower folks to have ownership over their part in the project.
+1. Empower folks to have ownership in the project.
 2. Reduce the bus factor. Where possible, no one person should be the sole holder of knowledge or skill for any critical aspect of the project.
 
-## Terms and Conditions
-- **Instigator:** The person who volunteered last week to coordinate this week's meeting. Keeps the meeting moving and models behavior. Also finds next week's volunteers. Keeps an eye out for too many tasks building up for one session.
-- **Alert system:** The person who will do the `@channel` check-in pre-reminder on Friday and real reminder on Saturday for people to write in to say what they've been working on or will work on.
-- **Renderer:** The person who draws up the whiteboard stuff (see bottom).
+## Terms and Conditions (overview)
+- **Instigator:** _Does not require knowledge of code or codebase._ Keep the meeting moving, long discussions are for breakout. If you don't have an answer, ask if someone else does.
+- **Renderer:** Does or deligates these things: Reserve the room, set up conference call stuff. Also, they write on the whiteboard ([see template](#the_whiteboard)).
+- **Jumper:** talks to new folks when they come in from orientation ([read more](#scripted_derailment)). Must be able to ask for help, knowledge of project helps.
+- **Alert system:** On Saturday, prompts folks to write meeting items in Slack. Example:
+```
+@cliffeffects: To keep things moving at the start of the meeting, please respond to this message in the thread:
+1. What you want to do during breakout
+2. Items to bring up in the meeting (that we’ll probably set up for breakout)
+3. If you got to work on anything during the week, that goes here (no shade thrown)
+```
+
+- **The Cage:** Meeting time. Sets up stuff for breakout.
+- **Breakout:** Individual/paired work time.
+- **ryh:** raise your hand.
+
+## Pre-CfB-Announcements
+1. **Renderer:** Reserve room.
+2. **Renderer:** Prep conference calling computers. Maybe hide them under the table.
+2. **Renderer:** Prep whiteboard with ([template](#the_whiteboard))?
+3. **Instigator:** Quickly look at github issues/PRs/Projects, Slack pre-meeting thread, etc, to get a handle on the state of the project.
+
+## CfB Annoucements
+**Instigator:** Make announcement with [this script](https://github.com/codeforboston/cliff-effects/wiki/CfB-Announcement).
 
 ## The Cage
-0. Before the meeting the instigator goes over the github issues and PRs to familiarize themselves with the current situation.
-1. During announcements, instigator uses [our description](https://github.com/codeforboston/cliff-effects/wiki/CfB-Announcement) to introduce the project.
-1. Instigator asks the renderer to draw up the meeting template on the whiteboard.
-2. Instigator goes around asking each person if they would be willing to volunteer for a role that hasn't been filled yet to be the coming week's instigator, renderer, or alert system. First ask people who haven't volunteered most recently for that role.
-3. 'Check in' - instigator starts us off answering 1 or more of these questions themselves, then prompts the next person. Each person prompts the  next person.(_note: Don't take a deep dive into these. That can happen after this. This is just to get a general picture of the situation and understand enough to act on the information later_):
-   1. **What have I been working on?** (Not necessarily directly related to Cliff Effects. E.g. self-educating.)
-   2. **What obstacles are in my way right now?** (Don't try to solve these now, pair people up later if needed)
-   3. **What new thoughts do I want to discuss later?** (Don't fully discuss these yet, just add them to a list on the whiteboard)
-4. Instigator - **keep an eye out for too many tasks building up for one session**. Coordinate triage if needed.
-4. (No deep discussions here!) Group skims current issues, flagging those that will be further discussed. Some are set aside for when the group break-out happens.
-5. Group discusses *pressing* issues needing the attention of the *whole group* and instigator prompts necessary changes to issue page.
-5. Group goes over future thoughts that are now on the list on the white board. Triage here too. Instigator prompts people to make issues or projects where it'd be useful.
-6. Instigator reminds people that they should write down their goal for the coming week(s) before they go, making it clear that the goal can just be to attend the next CfB meeting or some such.
-7. Starting with the instigator, people say what they'll work on next. The instigator keeps an eye out for people who need support or are working on the same stuff, and pair up people who need pairing up.
-8. Breakout! People break out and work on stuff.
-9. Current instigator shares the link to this wiki page with next week's instigator?
-10. People leave when they need to, writing up what they'll do.
-11. Between meetups, people check in. Be specific about what you've done or are planning to do. Or just say a thing. The Alert Systemer will ping the Slack channel with @channel as a reminder.
+_The main focus is setting stuff up for breakout, when people can talk about stuff in more detail_
+
+1. **Instigator:** As people come in tell them, `If you want to work on stuff instead of doing the meeting, go ahead and sit at <that end of the table>`.
+2. **Instigator:** say your name, pass it on to the next person. They should say their name and pass it on.
+3. **Instigator:** Set up next week's roles. Say, `Raise your hand (ryh) if you **won't** be <role> next week`. Pick the people, choosing someone who hasn't done that role in a while.
+4. **Instigator:** `Anyone who wants to work on stuff instead of meeting, go ahead`.
+5. **Instigator/Renderer:** No deep dives into anything right now. **Renderer** writes down items the Instigator says, and the people who want to participate in each item.
+  1. Use Slack meeting items to note breakout items and who wants to do those, note group items to discuss later.
+  2. `Anyone who has **nothing** more to add to the meeting, ryh,` then do the same thing with what people bring up.
+  3. [New feature, to be tested] Always a breakout item: This week's instigator talks to next week's instigator about how to be an instigator and what worked and didn't work about this meeting. You can do it now, or set up a time for later. Share link to this wiki page.
+  4. [New feature, to be tested] Always a breakout item, though for after new people come in: This week's Jumper goes over role with next week's Jumper.
+6. **Instigator:** Get group to discuss group items.
+7. **Instigator:** `Everyone who isn't blocked by anything, ryh.` Make blocks into breakout items and see if someone can help.
+8. **Instigator:** `Everyone who has something to do during breakout, ryh.` For those who don't have anything, see if they can pair up with another person, if they need to pair up with someone to do something they want to do, or if anyone can figure out some other way the person can help.
+9. **Instigator:** Help folks figure out the order of the breakout items.
+9. **Everyone:** Yell 'breakout!'. Or just break out into separate tasks.
 
 ## Scripted Derailment
-Often, new folks, just out of orientation, will join the group in the middle of a meeting. Stop action for a moment if possible and go around and just say names. If it's before the breakout, offer the new folks a seat and explain that when the group breaks out into tasks, they'll be brought on board. While broken out, next week's Alert System (or someone else, if needed) sits with them, answers what questions they can, notes down other questions, and finds out what they need to get up and running. Alert System then gets that knowledge to them through whatever means are available (themselves or others).
+Often new folks just out of orientation will join the group in the middle of a meeting. Before breakout:
+
+**Instigator:** Find a way to pause action and let the Jumper do their thing.
+**Jumper:** Starting with yourself, everyone goes around and says their names, including new folks. Then say, `Go ahead and take a seat and we'll talk more when everyone break out into tasks`
+
+During breakout:
+
+**Jumper:** Gather them in one end of the room, talk together, and help get them get set up to work. If they have questions you can't answer, or there's something you don't know how to do, note it down and ask the rest group for help later. More details:
+
+1. Start with, `First, if this project isn't a great fit, no worries at all, there's plenty to do at Code for Boston. If you end up not working on it anymore, no guilt, just let us know. It helps us keep this project on track.`
+2. `Do you understand what a cliff effect is and what the project is about?` If not, explain.
+3. `What are your goals and what kinds of things would you be excited to work on?` and, after that, `What amount of experience do you have with <whatever things they said>.` (We don't have any back-end work right now.) If you don't know how exactly they can fit in, `Great! I'm not sure what we have that would match up with that, but someone else might know`, then feel free to write the stuff on the whiteboard next to their names. Later, ask folks in the group whether they know how to fit in those interests.
+4. `What's the easiest way to reach you?` If needed, help them get on Slack and set it up so they can get notifications through email or phone, or figure out who can help them do that later.
+5. `Do any of you want to try out the prototype or set up the project on your local machine?` If yes, `The github repo is linked on Slack. It has a link to the page, and set up instructions. If you're not on Slack yet, the link is https://github.com/codeforboston/cliff-effects.`
 
 ## The Whiteboard
-_An example of what I imagine the whiteboard can look like (replace with pic?)_
-
-Only include the agenda if you feel industrious. That's a lot of text. If needed, we can put that on the screen.
+_(pic needed?)_
 
 ```
-Doing:        Agenda:                              Future Thoughts:    Next week:
-Jamil -       1. Write a thing before leaving!     1.                  Instigator - Noam
-Edna -        2. Check in on Sunday!               2.                  Renderer - Aiko
-Sam -         3. Next week's volunteers            3.                  Alert System - Jamie     
-                 1. Instigator -                   4.
-                 2. Alert system -
-                 3. Renderer -
-              4. Brief check-in round-robin.
-                 1. What I've been working on
-                 2. What's blocking me
-                 3. I've been thinking...
-              5. Skim old *relevant* issues
-              6. New thoughts/questions
-              7. Round-robin - Tonight I'd like to...
-              8. Break out
-              9. Write a thing before leaving!!!
+Next Week:              Breakout:
+Instigator:   Jamil     - Item name (names of those interested)
+Jumper:       Aiko      - Etc.
+Renderer:     Noam
+Alert System: Edna
 ```
-
-## After Hours
-1. This session's instigator debriefs with someone(s) about this week's process. Previous week's instigator may be a good candidate. Take notes on trouble spots. Integrate questions or ideas for improvements into this doc.
-2. This sessions instigator goes over this doc with next week's instigator, emphasizing and clarifying.
