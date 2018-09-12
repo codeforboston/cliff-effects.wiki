@@ -41,18 +41,17 @@ _The main focus is setting stuff up for breakout, when people can talk about stu
 
 1. **Instigator:** As people come in tell them, `If you want to work on stuff instead of doing the meeting, go ahead and sit at <that end of the table>`.
 2. **Instigator:** say your name, pass it on to the next person. They should say their name and pass it on.
-3. **Instigator:** Set up next week's roles. Say, `Raise your hand (ryh) if you **won't** be <role> next week`. Pick the people, choosing someone who hasn't done that role in a while.
-4. **Instigator:** `Anyone who wants to work on stuff instead of meeting, go ahead`.
-5. **Instigator/Renderer:** No deep dives into anything right now. **Renderer** writes down items the Instigator says, and the people who want to participate in each item.
-  1. Use Slack meeting items to note breakout items and who wants to do those, note group items to discuss later.
-  2. `Anyone who has **nothing** more to add to the meeting, ryh,` then do the same thing with what people bring up.
-  3. [New feature, to be tested] Always a breakout item: This week's instigator talks to next week's instigator about how to be an instigator and what worked and didn't work about this meeting. You can do it now, or set up a time for later. Share link to this wiki page.
-  4. [New feature, to be tested] Always a breakout item, though for after new people come in: This week's Jumper goes over role with next week's Jumper.
-6. **Instigator:** Get group to discuss group items.
-7. **Instigator:** `Everyone who isn't blocked by anything, ryh.` Make blocks into breakout items and see if someone can help.
-8. **Instigator:** `Everyone who has something to do during breakout, ryh.` For those who don't have anything, see if they can pair up with another person, if they need to pair up with someone to do something they want to do, or if anyone can figure out some other way the person can help.
-9. **Instigator:** Help folks figure out the order of the breakout items.
-9. **Everyone:** Yell 'breakout!'. Or just break out into separate tasks.
+3. **Instigator:** Set up next week's roles. Say, `Raise your hand (ryh) if you *won't* be <role> next week`. Pick the people, choosing someone who hasn't done that role in a while.
+4. **Instigator/Renderer:** No deep dives into anything right now. **Renderer** writes down items the Instigator says, and the people who want to participate in each item.
+   1. Use Slack meeting items to note breakout items and who wants to do those, note group items to discuss later.
+   2. `Anyone who has *nothing* more to add to the meeting, ryh,` then do the same thing with what people bring up.
+   3. [New feature, to be tested] Always a breakout item: This week's instigator talks to next week's instigator about how to be an instigator and what worked and didn't work about this meeting. You can do it now, or set up a time for later. Share link to this wiki page.
+   4. [New feature, to be tested] Always a breakout item, though for after new people come in: This week's Jumper goes over role with next week's Jumper.
+5. **Instigator:** Get group to discuss group items.
+6. **Instigator:** `Everyone who *isn't* blocked by anything, ryh.` Make blocks into breakout items and see if someone can help.
+7. **Instigator:** `Everyone who has something to do during breakout, ryh.` For those who don't have anything, see if they can pair up with another person, if they need to pair up with someone to do something they want to do, or if anyone can figure out some other way the person can help.
+8. **Instigator:** Help folks figure out the order of the breakout items.
+9. **Everyone:** Yell, 'Breakout!'. Or just break out into separate tasks.
 
 ## Scripted Derailment
 Often new folks just out of orientation will join the group in the middle of a meeting. Before breakout:
