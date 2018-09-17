@@ -1,5 +1,7 @@
 # Translating for Non-native-English Readers
 
+## New Instructions
+
 **The instructions below are old.** Use google folder now. Instructions are in every doc at the top. Let us know if they need to be made more clear: https://drive.google.com/drive/folders/1QDCwxmTWZ8-9nLUg_b0M47UYaHXFR3n0
 
 -----------------
