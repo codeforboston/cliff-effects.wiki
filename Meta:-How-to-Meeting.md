@@ -14,7 +14,7 @@ Our goals are to:
 ## Terms and Conditions (overview)
 - **Instigator:** _Does not require knowledge of code or codebase._ Keep the meeting moving, long discussions are for breakout. If you don't have an answer, ask if someone else does.
 - **Renderer:** Does or delegates these things: Reserve the room, set up conference call stuff. Also, they write on the whiteboard ([see template](#the-whiteboard)).
-- **Jumper:** talks to new folks when they come in from orientation ([read more](#scripted_derailment)). Must be able to ask for help, knowledge of project helps.
+- **Jumper:** talks to new folks when they come in from orientation ([see Scripted Derailment](#scripted-derailment)). Must be able to ask for help, knowledge of project helps.
 - **Alert system:** On Saturday, prompts folks to write meeting items in Slack. Example:
 ```
 @cliffeffects: To keep things moving at the start of the meeting, please respond to this message in the thread:
