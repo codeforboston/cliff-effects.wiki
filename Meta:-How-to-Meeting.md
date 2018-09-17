@@ -30,7 +30,7 @@ Our goals are to:
 ## Pre-CfB-Announcements
 1. **Renderer:** Reserve room (via the screen by the room's door).
 2. **Renderer:** Prep conference calling computers. Maybe hide them under the table.
-2. **Renderer:** Prep whiteboard with ([template](#the_whiteboard))?
+2. **Renderer:** Prep whiteboard with ([template](#thewhiteboard))?
 3. **Instigator:** Quickly look at github issues/PRs/Projects, Slack pre-meeting thread, etc, to get a handle on the state of the project.
 
 ## CfB Annoucements
