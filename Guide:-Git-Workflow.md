@@ -102,13 +102,13 @@ If you're worried about messing up, one absolutely surefire way to make sure tha
 6. Carry on from Step 2, item 2.
 7. Rinse and repeat.
 
-Now you won't have to worry about remembering to update a branch, about any conflicts that might occur between it and dev, or about diverging with 'origin'.
+Now you won't have to worry about remembering to update a branch or about diverging with 'origin'.
 
 ## Something went wrong
 
-If something goes wrong, there may be people working on the project who can help. @knod and others have some experience.
+If something goes wrong, there may be people working on the project who can help. @knod and others have some experience. There's also ohshitgit.com.
 
 <!--
 ## Git tutorials
-(the one on slack has some good stuff, but please don't use -f or --force without being sure of what you're doing)
+(the one on our Slack has some good stuff, but please don't use -f or --force without being sure of what you're doing)
 -->
