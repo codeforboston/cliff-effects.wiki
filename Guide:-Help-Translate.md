@@ -1,4 +1,5 @@
-### Thanks for helping with our localization project. Follow these instructions to contribute a new translation:
+# Translating for Non-native-English Readers
+Thanks for helping with our localization project. Follow these instructions to contribute a new translation.
 
 0. If you haven't yet, make sure to fork the project on GitHub and get it set up locally on your computer (see: [Getting Started with Github and Forks](https://github.com/codeforboston/cliff-effects/wiki/Guide:-Getting-Started-with-Github-and-Forks)).
 1. Find the two-letter code for the language you want to translate into on this page: [ISO 639-1 codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
