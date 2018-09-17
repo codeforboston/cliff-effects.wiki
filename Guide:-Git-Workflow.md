@@ -1,5 +1,10 @@
 # Git Workflow
 
+## Table of Contents
+- [Summary for advanced readers](#tldr-for-the-advanced-reader)
+- [Slightly longer short version](#slightly-longer-short-version)
+- [Most detailed version](#you-talkin-to-me)
+
 ## What's the Point?
 
 I've found this really helps me keep things clean and untangled when collaborating. A side benefit is that there are less merges, so less noise in the commits of the main branch. It looks long and complicated, but I've found it pretty simple and fast when actually doing it. I'm also open to any ideas for improvment, either in the flow itself, or in the description here.
@@ -9,7 +14,7 @@ I've found this really helps me keep things clean and untangled when collaborati
 ### The shortest explanation possible
 Never change the 'dev' branch in any way other than pulling in upstream. Do everything in new branches, deleting those branches as they get accepted.
 
-### Slightly longer short version
+### Slightly Longer Short Version
 First make an upstream remote to this repo. We'll call it 'cfb' here.
 
 1. `git checkout dev`
