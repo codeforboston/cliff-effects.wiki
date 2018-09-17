@@ -1,4 +1,7 @@
 # Translating for Non-native-English Readers
+
+**The instructions below are old.** Use google folder now. Instructions are in every doc at the top. Let us know if they need to be made more clear: https://drive.google.com/drive/folders/1QDCwxmTWZ8-9nLUg_b0M47UYaHXFR3n0
+
 Thanks for helping with our localization project. Follow these instructions to contribute a new translation.
 
 0. If you haven't yet, make sure to fork the project on GitHub and get it set up locally on your computer (see: [Getting Started with Github and Forks](https://github.com/codeforboston/cliff-effects/wiki/Guide:-Getting-Started-with-Github-and-Forks)).
