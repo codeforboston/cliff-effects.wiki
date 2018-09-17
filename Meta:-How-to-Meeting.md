@@ -13,7 +13,7 @@ Our goals are to:
 
 ## Terms and Conditions (overview)
 - **Instigator:** _Does not require knowledge of code or codebase._ Keep the meeting moving, long discussions are for breakout. If you don't have an answer, ask if someone else does.
-- **Renderer:** Does or deligates these things: Reserve the room, set up conference call stuff. Also, they write on the whiteboard ([see template](#the_whiteboard)).
+- **Renderer:** Does or delegates these things: Reserve the room, set up conference call stuff. Also, they write on the whiteboard ([see template](#the-whiteboard)).
 - **Jumper:** talks to new folks when they come in from orientation ([read more](#scripted_derailment)). Must be able to ask for help, knowledge of project helps.
 - **Alert system:** On Saturday, prompts folks to write meeting items in Slack. Example:
 ```
@@ -30,7 +30,7 @@ Our goals are to:
 ## Pre-CfB-Announcements
 1. **Renderer:** Reserve room (via the screen by the room's door).
 2. **Renderer:** Prep conference calling computers. Maybe hide them under the table.
-2. **Renderer:** Prep whiteboard with ([template](#thewhiteboard))?
+2. **Renderer:** Prep whiteboard with ([template](#the-whiteboard))?
 3. **Instigator:** Quickly look at github issues/PRs/Projects, Slack pre-meeting thread, etc, to get a handle on the state of the project.
 
 ## CfB Annoucements
