@@ -1,4 +1,4 @@
-# Git Workflow
+# Github Workflow
 
 ## Table of Contents
 - [Summary for advanced readers](#tldr-for-the-advanced-reader)
@@ -7,7 +7,7 @@
 
 ## What's the Point?
 
-I've found this really helps me keep things clean and untangled when collaborating. A side benefit is that there are less merges, so less noise in the commits of the main branch. It looks long and complicated, but I've found it pretty simple and fast when actually doing it. I'm also open to any ideas for improvment, either in the flow itself, or in the description here.
+I've found this really helps me keep things clean and untangled when collaborating. A side benefit is that there are less merges, so less noise in the commits of the main branch. It looks long and complicated, but I've found it pretty simple and fast when actually doing it. I'm also open to any ideas for improvement, either in the flow itself, or in the description here.
 
 ## TL;DR For The Advanced Reader
 
