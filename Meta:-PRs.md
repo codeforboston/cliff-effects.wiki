@@ -5,7 +5,7 @@ _For PR [makers](#pr-makers), reviewers, and mergers to level up_
 
 ## PR Makers
 
-### [WIP]
+### [WIP] - PR early and often
 
 PR early and often, even before your PR isn't ready to be merged. When you're first starting to work on a change, put [WIP] at the start of the PR title. [WIP] PRs won't be reviewed or merged, but it gives us access to the progress you've made (in case you get hit by a bus).
 
