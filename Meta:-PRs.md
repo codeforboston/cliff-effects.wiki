@@ -1,5 +1,7 @@
-# PR Standards of Excellence
+# Excellent PRs
 _For PR [makers](#pr-makers), reviewers, and mergers to level up_
+
+**PR** stands for 'pull request'. It's when someone on a branch somewhere is requesting someone else to `pull` their changes into a different branch. It can be from a fork, from just a different repo, or from a different branch on the same repo.
 
 **NOTE:** The UI this describes is from 09/21/18.
 
