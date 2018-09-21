@@ -7,7 +7,10 @@ The [stronger guidelines](#some-stronger-guidelines) are things we really want t
 
 ## Some Stronger Guidelines
 
-If no one who can review a PR has been around for a couple of weeks, or some other extreme situation comes up, anyone can approve a PR. One approval means the PR maker can merge their own PR. Two approvals means anyone can merge a PR. Don't review or merge [WIP] PRs.
+1. If no one who can review a PR has been around for a couple of weeks, or some other extreme situation comes up, anyone can approve a PR.
+2. One approval means the PR maker can merge their own PR.
+3. Two approvals means anyone can merge a PR.
+4. Don't review or merge [WIP] PRs.
 
 ## PR Makers
 
