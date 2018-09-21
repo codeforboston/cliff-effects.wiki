@@ -3,7 +3,7 @@ _For PR [makers](#pr-makers), reviewers, and mergers to level up_
 
 **NOTE:** The UI this describes is from 09/21/18.
 
-The [stronger guidelines](#some-stronger-guidelines) are things we really want to stick to. Everything else would be greatly appreciated.
+The [stronger guidelines](#some-stronger-guidelines) are things we really want to stick to. Anything else would be greatly appreciated.
 
 ## Some Stronger Guidelines
 
