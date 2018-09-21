@@ -1,11 +1,11 @@
 # Excellent PRs
 _For PR [makers](#pr-makers), [reviewers](#pr-reviewers), and mergers to level up_
 
+The [Stronger Guidelines](#some-stronger-guidelines) are things we really want to stick to. Anything else would be greatly appreciated.
+
 **PR** stands for 'pull request'. It's when someone on a branch somewhere is requesting someone else to `pull` their changes into a different branch. It can be from a fork, from just a different repo, or from a different branch on the same repo.
 
-**NOTE:** The UI this describes is from 09/21/18.
-
-The [stronger guidelines](#some-stronger-guidelines) are things we really want to stick to. Anything else would be greatly appreciated.
+**NOTE:** The UI this doc describes is from 09/21/18.
 
 ## Some Stronger Guidelines
 
