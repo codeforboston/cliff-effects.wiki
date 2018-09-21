@@ -131,6 +131,24 @@ That said, if you're taking that option, there are a few ways to do it:
     2. Supposedly you can push to the PR instead, but I (knod) haven't been able to do that successfully yet.
     3. If the person who made the PR is very responsive, you can push to your branch then make a PR on _their_ repo's branch. They can merge it in and their PR will show the changes.
 
+Usually, it'll be a conflict with changes that were made on our dev branch. This is how you work it out on your local repo:
+1. Be on your PR branch
+2. Make sure there are no new changes on there
+3. `git checkout -b merge-test`
+4. `git pull my-upstream-name-for-the-cfb-repo dev`
+5. See how hard the conflicts are to resolve.
+6. If you think you can take care of it as it is
+   1. Go back to your PR branch.
+   2. `git pull my-upstream-name-for-the-cfb-repo dev`
+   3. Fix the conflicts
+   4. `git add .`
+   5. `git commit`
+   6. `git push origin my-PR-branch-name-that-I-made`
+   7. You should be good!
+7. If you think you may be in a more complicated tangle, hit us up on Slack in the PR's issue, or some other creative way.
+
+If you're not the PR maker, just do the same basic stuff, but in combination with the other instructions given in number 2 above.
+
 ### I change a file by mistake
 
 It sounds a bit weird, but:
