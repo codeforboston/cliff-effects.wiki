@@ -56,6 +56,10 @@ Not that this has been a problem, but let's put it in words that all contributio
 
 We've all been guilty of blocking at some point or other. If a PR has some minor issues - it hasn't been linted, the comments have typos, you don't like the variable names, etc. - don't let it stop you from approving. You can fix those later if they're really bugging you.
 
+### Don't review a WIP
+
+'[WIP]' or 'WIP' stands for 'work in progress'. Don't review those or, if you do, just comment, don't approve or request changes. If you've already done the unthinkable, you can undo it by clicking on the reviews at the bottom of the 'Conversation' tab and dismissing your review.
+
 ### Travis tests
 
 Don't approve a PR that isn't passing the Travis CI tests, even if it's not the fault of the PR maker. Click on the Travis 'details' to see what the problem is. Maybe 'sign in with Github' (top right corner) and re-run the tests to see if it was just a temporary issue, like a timeout. If it's something more serious, do a review to ask for changes to the PR. If you think you know a bit about what's going on, or have some guesses, say so and describe what you're thinking. If you have no clue, say that instead.
