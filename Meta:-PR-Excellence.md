@@ -1,5 +1,5 @@
 # Excellent PRs
-_For PR [makers](#pr-makers), [reviewers](#pr-reviewers), and mergers to level up_
+_For PR [makers](#pr-makers), [reviewers](#pr-reviewers), [mergers](#pr-mergers), and everyone to level up_
 
 The [Stronger Guidelines](#some-stronger-guidelines) are things we really want to stick to. Anything else would be greatly appreciated.
 
