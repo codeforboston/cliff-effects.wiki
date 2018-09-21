@@ -50,15 +50,25 @@ If you're a [collaborator](https://help.github.com/articles/inviting-collaborato
 
 ## PR Reviewers
 
+### Do actually review the PR
+
+1. Read the code that's been changed to see if it makes sense.
+2. Watch out for changes in package-lock.json. If the PR hasn't deliberately changed the packages, package-lock.json should not be changed.
+3. Pull it to a new branch on your local repo and try it out yourself or try it out through the nelify preview. (We haven't yet discussed whether netlify is enough on its own.)
+
 ### Say yes more than you say no
 
-Not that this has been a problem, but let's put it in words that all contributions are welcome and should be encouraged. If you don't object to what it does, then it's good. If you don't love it, but you're willing to compromise, it's good. If you don't like what it does, or if it has some serious problems, have a respectful conversation about it. Try to assume good intentions from everyone involved.
+Not that this has been a problem, but let's put it in words that all contributions are welcome and should be encouraged. If you don't object to what it does, then approve it. If you don't love it, but you're willing to compromise, it's good. If you don't like what it does, or if it has some serious problems, have a respectful conversation about it. Try to assume good intentions from everyone involved.
+
+### When should I merge?
+
+See the stuff about [merging](#pr-mergers). If you don't want it to be merged yet, whatever it is, don't approve it and request that others hold off too.
 
 ### Avoid blocking
 
 We've all been guilty of blocking at some point or other. If a PR has some minor issues - it hasn't been linted, the comments have typos, you don't like the variable names, etc. - don't let it stop you from approving. You can fix those later if they're really bugging you.
 
-### Don't review a WIP
+### Don't review or merge a WIP
 
 '[WIP]' or 'WIP' stands for 'work in progress'. Don't review those or, if you do, just comment, don't approve or request changes. If you've already done the unthinkable, you can undo it by clicking on the reviews at the bottom of the 'Conversation' tab and dismissing your review.
 
@@ -85,3 +95,21 @@ If a PR doesn't have a label and/or project yet, please add at least one.
 ### Do I have to be requested?
 
 No, you can be a reviewer even if no one requested you to be one. Do be respectful, though.
+
+
+
+
+
+## PR Mergers
+
+### When to merge
+
+1. When there's one or more approvals and you're the one who made the PR.
+2. When you see a PR that has two or more approvals.
+3. When there some strange situation. For example, for a couple weeks, no one who can give you a review has been around.
+
+### When not to merge
+
+1. When the tests aren't passing, even if it's not because of this PR. See [Travis tests](#travis-tests) - that same stuff applies here too.
+2. When the PR is a work in progress - '[WIP]'.
+3. When there are merge conflicts.
