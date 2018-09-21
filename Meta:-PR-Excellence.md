@@ -106,7 +106,7 @@ No, you can be a reviewer even if no one requested you to be one. Do be respectf
 
 1. When there's one or more approvals and you're the one who made the PR.
 2. When you see a PR that has two or more approvals.
-3. When there some strange situation. For example, for a couple weeks, no one who can give you a review has been around.
+3. When there some strange situation. For example, everyone who could have given you a review hasn't been around for a couple of weeks.
 
 ### When not to merge
 
