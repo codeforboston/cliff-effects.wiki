@@ -1,5 +1,5 @@
 # Excellent PRs
-_For PR [makers](#pr-makers), [reviewers](#pr-reviewers), [mergers](#pr-mergers), and everyone to level up_
+_For PR [makers](#pr-makers), [reviewers](#pr-reviewers), [mergers](#pr-mergers), and [all of them](#everyone) to level up_
 
 The [Stronger Guidelines](#some-stronger-guidelines) are things we really want to stick to. Anything else would be greatly appreciated.
 
@@ -113,3 +113,33 @@ No, you can be a reviewer even if no one requested you to be one. Do be respectf
 1. When the tests aren't passing, even if it's not because of this PR. See [Travis tests](#travis-tests) - that same stuff applies here too.
 2. When the PR is a work in progress - '[WIP]'.
 3. When there are merge conflicts.
+
+
+
+
+
+## Everyone
+
+### Merge conflicts
+
+Don't do anything if it's a WIP. Otherwise, either the person who made the PR has to fix it and push again, or someone else has to resolve the conflict. If you do the second one, **make sure you coordinate with the person who made the PR** (unless they've disappeared). The person who made the PR will be out of sync with their branch after that and will have to **pull before making any new changes** to avoid new conflicts.
+
+That said, if you're taking that option, there are a few ways to do it:
+1. Sometimes you can use Github to edit the code right there. The down-side is that you won't be able to test our your code before merging the change into the PR.
+2. Another way is to [pull the PR into your local repo](https://help.github.com/articles/checking-out-pull-requests-locally/#modifying-an-inactive-pull-request-locally), fix the conflicts there and then...
+    1. Well, push to your repo and make a new PR from your branch.
+    2. Supposedly you can push to the PR instead, but I (knod) haven't been able to do that successfully yet.
+    3. If the person who made the PR is very responsive, you can push to your branch then make a PR on _their_ repo's branch. They can merge it in and their PR will show the changes.
+
+### I change a file by mistake
+
+It sounds a bit weird, but:
+1. Go to the branch of the PR.
+2. Make sure there aren't any changes on the branch.
+3. Find the SHA of the last commit where the file was the way it was supposed to be.
+4. Assuming the SHA was 'c5f567' and the file's path was '/p/n.ext', do `git checkout c5f567 -- /p/n.ext`
+5. `git add .`
+6. `git commit`
+7. Push the changes to the PR.
+
+Based off of https://stackoverflow.com/a/215731
