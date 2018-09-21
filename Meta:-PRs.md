@@ -1,7 +1,13 @@
 # PR Standards of Excellence
 _For PR [makers](#pr-makers), reviewers, and mergers to level up_
 
-**NOTE:** The Github UI this describes is from 09/21/18.
+**NOTE:** The UI this describes is from 09/21/18.
+
+The [stronger guidelines](#some-stronger-guidelines) are things we really want to stick to. Everything else would be greatly appreciated.
+
+## Some Stronger Guidelines
+
+If no one who can review a PR has been around for a couple of weeks, or some other extreme situation comes up, anyone can approve a PR. One approval means the PR maker can merge their own PR. Two approvals means anyone can merge a PR. Don't review or merge [WIP] PRs.
 
 ## PR Makers
 
@@ -32,3 +38,41 @@ If you forget to do it from the PR title and the PR has been closed (merged or t
 ### Labels and Projects
 
 If you're a [collaborator](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/), it'd be great if you could add labels to the PR, or show that this PR is related to an ongoing ['project'](https://github.com/codeforboston/cliff-effects/projects) in the repo. It can help us see the big picture of what's been going on in the project. In the column on the right, click on the gear icons for 'Labels' and 'Projects' and see if there's anything that seems related to what your PR is doing.
+
+
+
+
+
+## PR Reviewers
+
+### Say yes more than you say no
+
+Not that this has been a problem, but let's put it in words that all contributions are welcome and should be encouraged. If you don't object to what it does, then it's good. If you don't love it, but you're willing to compromise, it's good. If you don't like what it does, or if it has some serious problems, have a respectful conversation about it. Try to assume good intentions from everyone involved.
+
+### Avoid blocking
+
+We've all been guilty of blocking at some point or other. If a PR has some minor issues - it hasn't been linted, the comments have typos, you don't like the variable names, etc. - don't let it stop you from approving. You can fix those later if they're really bugging you.
+
+### Travis tests
+
+Don't approve a PR that isn't passing the Travis CI tests, even if it's not the fault of the PR maker. Click on the Travis 'details' to see what the problem is. Maybe 'sign in with Github' (top right corner) and re-run the tests to see if it was just a temporary issue, like a timeout. If it's something more serious, do a review to ask for changes to the PR. If you think you know a bit about what's going on, or have some guesses, say so and describe what you're thinking. If you have no clue, say that instead.
+
+Also, check whether the actual build itself is failing the Travis tests. If they built their PR on top of a failing build, that's not their fault. Still don't accept their PR - the repo's failing tests might be hiding the PR's own problems. Wait till you've fixed the problem in the repo, have them merge those changes, and then see if their build passes. 
+
+### The PR maker disappears
+
+You've got a couple of options here. If it's not a critical PR, you can wait a while (two or three weeks if possible) to see if they manage to come back. Also, if it's an issue a person new to coding, or new to the project, can easily solve, you can give them the issue instead and they can start over if they want.
+
+If you do want to keep the work that's already in the PR, you can always add the user's remote repo address to your local repo, pull their branch, do work on top of it, and make a new PR with it. If they've deleted their branch, or you don't like doing it that way, there's also a [way to do it directly from the PR](https://help.github.com/articles/checking-out-pull-requests-locally/#modifying-an-inactive-pull-request-locally).
+
+### I like the PR, but there's more I want to talk about
+
+In that case, don't approve or request changes. You can review just to 'comment'. You can also just write comments in the thread. You can also bring it up in the Slack channel or in a meeting. If it makes sense, you can make an issue about it.
+
+### Labels and projects
+
+If a PR doesn't have a label and/or project yet, please add at least one.
+
+### Do I have to be requested?
+
+No, you can be a reviewer even if no one requested you to be one. Do be respectful, though.
