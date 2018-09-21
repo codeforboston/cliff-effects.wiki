@@ -13,7 +13,7 @@ When you're ready for your PR to be reviewed and judged, remove the [WIP] from t
 
 ### Ask for reviewers
 
-If you're a collaborator and your ready for your PR to be judged, make sure you're in the 'Conversation' tab and look in the right column of the PR at the top. You should see 'Reviewers' there. Click on the gear icon to add **at least two reviewers** to your PR. Right now (09/21/18), @ethanbb, @wacii, @knod, and @pporfilio are all good bets.
+If you're a [collaborator](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/) and your ready for your PR to be judged, make sure you're in the 'Conversation' tab and look in the right column of the PR at the top. You should see 'Reviewers' there. Click on the gear icon to add **at least two reviewers** to your PR. Right now (09/21/18), @ethanbb, @wacii, @knod, and @pporfilio are all good bets. Only collaborators can be reviewers.
 
 **NOTE:** We're all volunteers and reviews might take a while to come in. If we take too long, do feel free to ping us with a comment in the PR or a message on Slack.
 
@@ -31,5 +31,4 @@ If you forget to do it from the PR title and the PR has been closed (merged or t
 
 ### Labels and Projects
 
-If you're a collaborator, it'd be great if you could add labels to the PR, or show that this PR is related to an ongoing ['project'](https://github.com/codeforboston/cliff-effects/projects) in the repo. It can help us see the big picture of what's been going on in the project. In the column on the right, click on the gear icons for 'Labels' and 'Projects' and see if there's anything that seems related to what your PR is doing.
-
+If you're a [collaborator](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/), it'd be great if you could add labels to the PR, or show that this PR is related to an ongoing ['project'](https://github.com/codeforboston/cliff-effects/projects) in the repo. It can help us see the big picture of what's been going on in the project. In the column on the right, click on the gear icons for 'Labels' and 'Projects' and see if there's anything that seems related to what your PR is doing.
