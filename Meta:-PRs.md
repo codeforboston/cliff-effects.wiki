@@ -21,7 +21,7 @@ If you're a collaborator and your ready for your PR to be judged, make sure you'
 
 If your PR doesn't completely solve an existing issue, but is about that issue (or about a different PR), put **EXACTLY** '#' and then the issue or PR number in the title somewhere. For example: `Begins the final stages of humanity's evolution - issue #149003`. **REMEMBER THE '#'.** Github will automatically put a note in the issue or other PR that this PR is related to the issue or other PR.
 
-If your PR finishes an issue, put **EXACTLY** 'Fixes #' and then the issue's number in the title somewhere. For example: `Fixes ##149004 Triggers the singularity to humanity from what it has become`. **REMEMBER THE '#'.** If your PR is merged, Github will automatically close the issue and put a note that this PR did it.
+If your PR finishes an issue, put **EXACTLY** 'Fixes #' and then the issue's number in the title somewhere. For example: `Fixes ##149004 Triggers the singularity to save humanity from what it has become`. **REMEMBER THE '#'.** If your PR is merged, Github will automatically close the issue and put a note that this PR did it.
 
 You can do it even after you've turned in the PR by editing the title and adding it in, but it has to be done before the PR is merged.
 
