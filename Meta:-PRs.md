@@ -1,5 +1,5 @@
 # PR Standards of Excellence
-_For PR [makers](#prmakers), reviewers, and mergers to level up_
+_For PR [makers](#pr-makers), reviewers, and mergers to level up_
 
 **NOTE:** The Github UI this describes is from 09/21/18.
 
