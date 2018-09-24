@@ -29,54 +29,56 @@ Our goals are to:
 - **ryh:** raise your hand.
 
 ## Pre-CfB-Announcements
-1. **Renderer:** Reserve room (via the screen by the room's door).
-2. **Renderer:** Prep conference calling computers. Maybe hide them under the table.
-2. **Renderer:** Prep whiteboard with ([template](#the-whiteboard))?
-3. **Instigator:** Quickly look at github issues/PRs/Projects, Slack pre-meeting thread, etc, to get a handle on the state of the project.
+1. [ ] **Renderer:** Reserve room (via the screen by the room's door).
+2. [ ] **Renderer:** Prep conference calling computers. Maybe hide them under the table.
+3. [ ] **Renderer:** Prep whiteboard with ([template](#the-whiteboard))?
+4. [ ] **Instigator:** Quickly look at github issues/PRs/Projects, Slack pre-meeting thread, etc, to get a handle on the state of the project.
 
 ## CfB Annoucements
-**Instigator:** Make announcement with [this script](https://github.com/codeforboston/cliff-effects/wiki/CfB-Announcement).
+[ ] **Instigator:** Make announcement with [this script](https://github.com/codeforboston/cliff-effects/wiki/CfB-Announcement).
 
 ## The Cage
 _The main focus is setting stuff up for breakout, when people can talk about stuff in more detail_
 
-1. **Instigator:** As people come in tell them, `If you want to work on stuff instead of doing the meeting, go ahead and sit at <that end of the table>`.
-2. **Instigator:** say your name, pass it on to the next person. They should say their name and pass it on.
-3. **Instigator:** Set up next week's roles. Say, `Raise your hand (ryh) if you *won't* be <role> next week`. Pick the people, choosing someone who hasn't done that role in a while.
-4. **Instigator/Renderer:** No deep dives into anything right now. **Renderer** writes down items the Instigator says, and the people who want to participate in each item.
-   1. Use Slack meeting items to note breakout items and who wants to do those, note group items to discuss later.
-   2. `Anyone who has *nothing* more to add to the meeting, ryh,` then do the same thing with what people bring up.
-   3. [New feature, to be tested] Always a breakout item: This week's instigator talks to next week's instigator about how to be an instigator and what worked and didn't work about this meeting. You can do it now, or set up a time for later. Share link to this wiki page.
-   4. [New feature, to be tested] Always a breakout item, though for after new people come in: This week's Jumper goes over role with next week's Jumper.
-5. **Instigator:** Get group to discuss group items.
-6. **Instigator:** `Everyone who *isn't* blocked by anything, ryh.` Make blocks into breakout items and see if someone can help.
-7. **Instigator:** `Everyone who has something to do during breakout, ryh.` For those who don't have anything, see if they can pair up with another person, if they need to pair up with someone to do something they want to do, or if anyone can figure out some other way the person can help.
-8. **Instigator:** Help folks figure out the order of the breakout items.
-9. **Everyone:** Yell, 'Breakout!'. Or just break out into separate tasks.
+1. [ ] **Instigator:** As people come in tell them, `If you want to work on stuff instead of doing the meeting, go ahead and sit at <that end of the table>`.
+2. [ ] **Instigator:** say your name, pass it on to the next person. They should say their name and pass it on.
+3. [ ] **Instigator:** Set up next week's roles. Say, `Raise your hand (ryh) if you *won't* be <role> next week`. Pick the people, choosing someone who hasn't done that role in a while.
+4. [ ] **Instigator/Renderer:** No deep dives into anything right now. **Renderer** writes down items the Instigator says, and the people who want to participate in each item.
+   1. [ ] Use Slack meeting items to note breakout items and who wants to do those, note group items to discuss later.
+   2. [ ] `Anyone who has *nothing* more to add to the meeting, ryh,` then do the same thing with what people bring up.
+   3. [ ] [New feature, to be tested] Always a breakout item: This week's instigator talks to next week's instigator about how to be an instigator and what worked and didn't work about this meeting. You can do it now, or set up a time for later. Share link to this wiki page.
+   4. [ ] [New feature, to be tested] Always a breakout item, though for after new people come in: This week's Jumper goes over role with next week's Jumper.
+   5. [ ] [Same] Same for Alert System and Renderer.
+5. [ ] **Instigator:** Prompt group to discuss group items.
+6. [ ] **Instigator:** `Everyone who *isn't* blocked by anything, ryh.` Make blocks into breakout items and see if someone can help.
+7 [ ]. **Instigator:** `Everyone who has something to do during breakout, ryh.` For those who don't have anything, see if they can pair up with another person, if they need to pair up with someone to do something they want to do, or if anyone can figure out some other way the person can help.
+8. [ ] **Instigator:** Help folks figure out the order of the breakout items. Things that go first: things that otherwise block individual breakout actions, fast items. Keep in mind: What groupings will conflict with other groupings. Triage: If there are too many items, delay some till another time or outside discussion.
+9. [ ] **Everyone:** Yell, 'Breakout!'. Or just break out into separate tasks.
+10. [ ] **Instigator:** When a breakout item gets finished, help unmoored people find new items. Pop your head up sometimes to check on folks.
 
 ## Scripted Derailment
 Often new folks just out of orientation will join the group in the middle of a meeting. Before breakout:
 
-**Instigator:** Find a way to pause action and let the Jumper do their thing.
-**Jumper:** Starting with yourself, everyone goes around and says their names, including new folks. Then say, `Go ahead and take a seat and we'll talk more when everyone break out into tasks`
+1. [ ] **Instigator:** Find a way to pause action and let the Jumper do their thing.
+2. [ ] **Jumper:** Starting with yourself, everyone goes around and says their names, including new folks. Then say, `Go ahead and take a seat and we'll talk more when everyone break out into tasks`
 
 During breakout:
 
 **Jumper:** Gather them in one end of the room, talk together, and help get them get set up to work. If they have questions you can't answer, or there's something you don't know how to do, note it down and ask the rest group for help later. More details:
 
-1. Start with, `First, if this project isn't a great fit, no worries at all, there's plenty to do at Code for Boston. If you end up not working on it anymore, no guilt, just let us know. It helps us keep this project on track.`
-2. `Do you understand what a cliff effect is and what the project is about?` If not, explain.
-3. `What are your goals and what kinds of things would you be excited to work on?` and, after that, `What amount of experience do you have with <whatever things they said>.` (We don't have any back-end work right now.) If you don't know how exactly they can fit in, `Great! I'm not sure what we have that would match up with that, but someone else might know`, then feel free to write the stuff on the whiteboard next to their names. Later, ask folks in the group whether they know how to fit in those interests.
-4. `What's the easiest way to reach you?` If needed, help them get on Slack and set it up so they can get notifications through email or phone, or figure out who can help them do that later.
-5. `Do any of you want to try out the prototype or set up the project on your local machine?` If yes, `The github repo is linked on Slack. It has a link to the page, and set up instructions. If you're not on Slack yet, the link is https://github.com/codeforboston/cliff-effects.`
+1. [ ] Start with, `First, if this project isn't a great fit, no worries at all, there's plenty to do at Code for Boston. If you end up not working on it anymore, no guilt, just let us know. It helps us keep this project on track.`
+2. [ ] `Do you understand what a cliff effect is and what the project is about?` If not, explain.
+3. [ ] `What are your goals and what kinds of things would you be excited to work on?` and, after that, `What amount of experience do you have with <whatever things they said>.` (We don't have any back-end work right now.) If you don't know how exactly they can fit in, `Great! I'm not sure what we have that would match up with that, but someone else might know`, then feel free to write the stuff on the whiteboard next to their names. Later, ask folks in the group whether they know how to fit in those interests.
+4. [ ] `What's the easiest way to reach you?` If needed, help them get on Slack and set it up so they can get notifications through email or phone, or figure out who can help them do that later.
+5. [ ] `Do any of you want to try out the prototype or set up the project on your local machine?` If yes, `The github repo is linked on Slack. It has a link to the page, and set up instructions. If you're not on Slack yet, the link is https://github.com/codeforboston/cliff-effects. There are setup instructions at the bottom that we want to try out on people to see if we can make them more clear.`
 
 ## The Whiteboard
 _(pic needed?)_
 
 ```
 Next Week:              Breakout:
-Instigator:             - Instigator debrief <names>
-Jumper:                 - Jumper debrief <names>
-Renderer:               - Renderer debrief <names>
-Alert System:           - Item name (names of those interested)
+Instigator:             - Meeting role debriefs <names>
+Jumper:                 - Item name (names of those interested)
+Renderer:               - etc.
+Alert System:
 ```
