@@ -18,9 +18,10 @@ Our goals are to:
 - **Alert system:** On Saturday, prompts folks to write meeting items in Slack. Example:
 ```
 @cliffeffects: To keep things moving at the start of the meeting, please respond to this message in the thread:
-1. What you want to do during breakout
-2. Items to bring up in the meeting (that we’ll probably set up for breakout)
-3. If you got to work on anything during the week, that goes here (no shade thrown)
+1. Breakout action items you're already set up to do
+2. Breakout discussion items you'd like other people's input on
+3. If you got to work on anything during the week, that goes here (no shade thrown, it's just so people can keep up to date about what's been going on)
+4. If you did other fun stuff this week, that goes here
 ```
 
 - **The Cage:** Meeting time. Sets up stuff for breakout.
