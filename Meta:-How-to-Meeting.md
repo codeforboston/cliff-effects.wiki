@@ -35,7 +35,7 @@ Our goals are to:
 4. [ ] **Instigator:** Quickly look at github issues/PRs/Projects, Slack pre-meeting thread, etc, to get a handle on the state of the project.
 
 ## CfB Annoucements
-[ ] **Instigator:** Make announcement with [this script](https://github.com/codeforboston/cliff-effects/wiki/CfB-Announcement).
+1. [ ] **Instigator:** Make announcement with [this script](https://github.com/codeforboston/cliff-effects/wiki/CfB-Announcement).
 
 ## The Cage
 _The main focus is setting stuff up for breakout, when people can talk about stuff in more detail_
