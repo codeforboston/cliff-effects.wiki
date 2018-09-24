@@ -74,8 +74,8 @@ _(pic needed?)_
 
 ```
 Next Week:              Breakout:
-Instigator:   Jamil     - Item name (names of those interested)
-Jumper:       Aiko      - Etc.
-Renderer:     Noam
-Alert System: Edna
+Instigator:             - Instigator debrief <names>
+Jumper:                 - Jumper debrief <names>
+Renderer:               - Renderer debrief <names>
+Alert System:           - Item name (names of those interested)
 ```
