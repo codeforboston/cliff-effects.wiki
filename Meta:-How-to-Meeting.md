@@ -70,7 +70,7 @@ During breakout:
 2. [ ] `Do you understand what a cliff effect is and what the project is about?` If not, explain.
 3. [ ] `What are your goals and what kinds of things would you be excited to work on?` and, after that, `What amount of experience do you have with <whatever things they said>.` (We don't have any back-end work right now.) If you don't know how exactly they can fit in, `Great! I'm not sure what we have that would match up with that, but someone else might know`, then feel free to write the stuff on the whiteboard next to their names. Later, ask folks in the group whether they know how to fit in those interests.
 4. [ ] `What's the easiest way to reach you?` If needed, help them get on Slack and set it up so they can get notifications through email or phone, or figure out who can help them do that later.
-5. [ ] `Do any of you want to try out the prototype or set up the project on your local machine?` If yes, `The github repo is linked on Slack. It has a link to the page, and set up instructions. If you're not on Slack yet, the link is https://github.com/codeforboston/cliff-effects. There are setup instructions at the bottom that we want to try out on people to see if we can make them more clear.`
+5. [ ] `Do any of you want to try out the prototype or set up the project on your local machine?` If yes, `The github repo is linked on Slack. It has a link to the page, and set up instructions. If you're not on Slack yet, the link is` https://github.com/codeforboston/cliff-effects. `There are setup instructions at the bottom that we want to try out on people to see if we can make them more clear.`
 
 ## The Whiteboard
 _(pic needed?)_
