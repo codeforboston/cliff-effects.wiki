@@ -51,7 +51,7 @@ _The main focus is setting stuff up for breakout, when people can talk about stu
    5. [ ] [Same] Same for Alert System and Renderer.
 5. [ ] **Instigator:** Prompt group to discuss group items.
 6. [ ] **Instigator:** `Everyone who *isn't* blocked by anything, ryh.` Make blocks into breakout items and see if someone can help.
-7 [ ]. **Instigator:** `Everyone who has something to do during breakout, ryh.` For those who don't have anything, see if they can pair up with another person, if they need to pair up with someone to do something they want to do, or if anyone can figure out some other way the person can help.
+7. [ ] **Instigator:** `Everyone who has something to do during breakout, ryh.` For those who don't have anything, see if they can pair up with another person, if they need to pair up with someone to do something they want to do, or if anyone can figure out some other way the person can help.
 8. [ ] **Instigator:** Help folks figure out the order of the breakout items. Things that go first: things that otherwise block individual breakout actions, fast items. Keep in mind: What groupings will conflict with other groupings. Triage: If there are too many items, delay some till another time or outside discussion.
 9. [ ] **Everyone:** Yell, 'Breakout!'. Or just break out into separate tasks.
 10. [ ] **Instigator:** When a breakout item gets finished, help unmoored people find new items. Pop your head up sometimes to check on folks.
