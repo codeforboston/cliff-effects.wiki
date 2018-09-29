@@ -10,7 +10,7 @@ The tool is not meant to be used to make financial decisions. We didn't have acc
 
 ### Summary
 
-The client puts in their information. Valid answers ([see the definition of valid input](#d1-valid-input)) is processed into the [`client`](#d2-the-client-object) object. Calculations are made, and the result of the calculations are displayed.
+The client puts in their information. Valid answers ([see the definition of valid input](#d1-valid-input)) are processed into the [`client`](#d2-the-client-object) object. Calculations are made, and the result of the calculations are displayed.
 
 1. At the start, the client data is filled with valid default values (to be linked). That practice is [an open question](#e3-default-client-data).
 2. The client then answers questions.
