@@ -111,11 +111,11 @@ The type of interaction our partners were looking for was a user-friendly one. S
 
 ### G1. WARNING: Values the user shouldn't change
 
-The options for what circumstances the user can try to predict can be expanded. That said, never allow users to change certain kinds of future values. For example, a value like `future.rentShare` - they're not in charge of their subsidy. They can change `future.contractRent`, which is out of their control, but still something that the calculations aren't changing themselves.
+In the future, this tool could let users try out changes in multiple life circumstances, not just their future income. That said, it should never allow users to change certain kinds of future values. For example, the client currently needs to put in their _current_ rent share, but they should never be able to change their future rent share amount - that's for the tool to calculate. They can change their future contract rent, in case their landlord is changing the total rent, but never the rent share.
 
 ### G2. Snippets
 
-Snippets are the way we're working on making the app translatable. As you can see, they have version numbers in the language files. When big changes are made to an English snippet, we bump up that snippet's version number. We then use that to be able to tell what snippets are out of date in other languages. If a snippet is out of date in another language, the app uses the English snippet by default. When another language's snippet is brought up-to-date with the English one, it's version number is updated and it will be used in the app again.
+Snippets are the way we're working on making the app translatable. As you can see, they have version numbers in the language files. When big changes are made to an English snippet, we bump up that snippet's version number. We then use that to be able to tell what snippets are out of date in other languages. If a snippet is out of date in another language, the app uses the English snippet by default. When another language's snippet is brought up-to-date with the English one, its version number is updated and it will be used in the app again.
 
 When the code preps the snippets for the app, though, it gets rid of the version numbers so that it'll be easier to maintain the code as snippets change. Because we don't want the key name change to be invisible, we decided to add `i_` to the beginning of the snippet. That way a person new to the project can at least see that the weirdness is deliberate and can easily search the code for `i_` to find the source.
 
