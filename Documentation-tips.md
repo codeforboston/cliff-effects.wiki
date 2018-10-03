@@ -21,4 +21,7 @@ We're using JSDoc (the [syntax](http://usejsdoc.org/) and the [package](https://
 
 * To document nested keys of an object, such as the `state` of a React component, you can use `@property` in the same way as you would use `@param` for a function. First describe the object generally at the top, then document each key with an `@property` line. They can be nested as deep as you like, but a parent object has to be described before you describe its children. So if you have a line like `@property x.y - something`, you should have a line like `@property x - something else` above that. Note that in this case, `x` is a key of the top-level object, not the top-level object itself.
 
+* When documenting a class (React component or otherwise), you can put the constructor parameters (`props` for a React component) in the same comment as the class description. We're going to prefer it this way because it looks cleaner. Just use `@param` in there and it should work.
+  * Also, if the class extends something (like React.Component), don't forget to use an `@extends` annotation to make note of that.
+
 * (If you have more tips, feel free to expand this page!)
