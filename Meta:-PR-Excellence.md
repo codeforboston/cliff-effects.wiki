@@ -15,6 +15,45 @@ The [Stronger Guidelines](#some-stronger-guidelines) are things we really want t
 4. Don't review or merge [WIP] PRs.
 5. If there's a conversation going on in the PR that's been active sometime in the past week, please let that conversation play out before approving. If you're willing, go ahead and add your thoughts to that conversation.
 
+
+
+
+
+### Table of Contents for 'Everyone' Section
+
+[Everyone](everyone)
+1. [Merge conflicts](#merge-conflicts)
+2. [I changed a file by mistake](#i-changed-a-file-by-mistake)
+3. [I changed my dev branch by mistake](#i-changed-my-dev-branch-by-mistake)
+
+### Regular Table of Contents
+
+1. [PR Makers](#pr-makers)
+   1. [[WIP] - PR early and often](#-wip----pr-early-and-often)
+   1. [Ask for reviewers](#ask-for-reviewers)
+   1. [Connect your work to issues (automatically)](#connect-your-work-to-issues--automatically-)
+   1. [Connect your work to issues (manually)](#connect-your-work-to-issues--manually-)
+   1. [Labels and projects](#labels-and-projects)
+1. [PR Reviewers](#pr-reviewers)
+   1. [Notice what's already going on](#notice-what-s-already-going-on)
+   1. [Do actually review the PR](#do-actually-review-the-PR)
+   1. [Say yes more than you say no](#say-yes-more-than-you-say-no)
+   1. [When should I merge?](#when-should-I-merge-)
+   1. [Avoid blocking](#avoid-blocking)
+   1. [Don't approve, request changes for, or merge a WIP](#don-t-approve--request-changes-for--or-merge-a-WIP)
+   1. [Travis tests](#travis-tests)
+   1. [The PR maker disappears](#the-pr-maker-disappears)
+   1. [I like the PR, but there's more I want to talk about](#i-like-the-pr--but-there-s-more-I-want-to-talk-about)
+   1. [Labels and projects](#labels-and-projects)
+   1. [Do I have to be requested?](#do-I-have-to-be-requested-)
+1. [PR Mergers](#pr-mergers)
+   1. [When to merge](#when-to-merge)
+   1. [When not to merge](#when-not-to-merge)
+
+
+
+
+
 ## PR Makers
 
 ### [WIP] - PR early and often
@@ -41,7 +80,7 @@ You can do it even after you've turned in the PR by editing the title and adding
 
 If you forget to do it from the PR title and the PR has been closed (merged or turned down), editing the title won't fix it. Please go to the issue that your PR works on and put your PR's commit number in the comments of the issue. You can find your commit number at the bottom of the page of the merged PR, which is in the closed PRs. If it closes the issue, please say so and then close the issue.
 
-### Labels and Projects
+### Labels and projects
 
 If you're a [collaborator](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/), it'd be great if you could add labels to the PR, or show that this PR is related to an ongoing ['project'](https://github.com/codeforboston/cliff-effects/projects) in the repo. It can help us see the big picture of what's been going on in the project. In the column on the right, click on the gear icons for 'Labels' and 'Projects' and see if there's anything that seems related to what your PR is doing.
 
