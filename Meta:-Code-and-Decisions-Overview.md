@@ -1,4 +1,4 @@
-A little bit about this tool and a living document.
+A living document and little bit about this tool.
 
 ## Disclaimer
 
