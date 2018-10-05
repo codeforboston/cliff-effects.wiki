@@ -156,7 +156,7 @@ No, you can be a reviewer even if no one requested you to be one. Do be respectf
 
 1. When the tests aren't passing, even if it's not because of this PR. See [Travis tests](#travis-tests) - that same stuff applies here too.
 2. When someone else has requested changes.
-3. When the PR is a work in progress - '[WIP]'.
+3. When the PR is a work in progress - it should have '[WIP]' in its title.
 
 
 
