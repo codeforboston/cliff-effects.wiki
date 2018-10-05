@@ -51,6 +51,11 @@ If you're a [collaborator](https://help.github.com/articles/inviting-collaborato
 
 ## PR Reviewers
 
+### Notice what's already going on
+
+1. If someone has requested changes, don't approve of a PR, though definitely comment to let people know why you're thinking about the PR.
+2. If there's a conversation going on in the PR that's been active sometime in the past week, please let that conversation play out before approving. If you're willing, go ahead and add your thoughts to that conversation.
+
 ### Do actually review the PR
 
 1. Read the code that's been changed to see if it makes sense.
@@ -67,9 +72,9 @@ See the stuff about [merging](#pr-mergers). If you don't want it to be merged ye
 
 ### Avoid blocking
 
-We've all been guilty of blocking at some point or other. If a PR has some minor issues - it hasn't been linted, the comments have typos, you don't like the variable names, etc. - don't let it stop you from approving. You can fix those later if they're really bugging you.
+We've all been guilty of blocking at some point or other. If a PR has some minor issues - it hasn't been linted, the comments have typos, you don't like the variable names, etc. - don't let it stop you from approving. You can fix those later if they're really bugging you. If it's not breaking the app's situation, fold it in.
 
-### Don't review or merge a WIP
+### Don't approve, request changes for, or merge a WIP
 
 '[WIP]' or 'WIP' stands for 'work in progress'. Don't review those or, if you do, just comment, don't approve or request changes. If you've already done the unthinkable, you can undo it by clicking on the reviews at the bottom of the 'Conversation' tab and dismissing your review.
 
@@ -112,8 +117,8 @@ No, you can be a reviewer even if no one requested you to be one. Do be respectf
 ### When not to merge
 
 1. When the tests aren't passing, even if it's not because of this PR. See [Travis tests](#travis-tests) - that same stuff applies here too.
-2. When the PR is a work in progress - '[WIP]'.
-3. When there are merge conflicts.
+2. When someone else has requested changes.
+3. When the PR is a work in progress - '[WIP]'.
 
 
 
@@ -136,21 +141,21 @@ Usually, it'll be a conflict with changes that were made on our dev branch. This
 1. Be on your PR branch
 2. Make sure there are no new changes on there
 3. `git checkout -b merge-test`
-4. `git pull my-upstream-name-for-the-cfb-repo dev`
+4. `git pull your-name-for-the-cfb-online-repo-link dev`
 5. See how hard the conflicts are to resolve.
 6. If you think you can take care of it as it is
    1. Go back to your PR branch.
-   2. `git pull my-upstream-name-for-the-cfb-repo dev`
+   2. `git pull your-name-for-the-cfb-online-repo-link dev`
    3. Fix the conflicts
    4. `git add .`
    5. `git commit`
    6. `git push origin my-PR-branch-name-that-I-made`
    7. You should be good!
-7. If you think you may be in a more complicated tangle, hit us up on Slack in the PR's issue, or some other creative way.
+7. If you think you may be in a more complicated tangle, hit us up on Slack, in the PR's issue, or some other creative way.
 
-If you're not the PR maker, just do the same basic stuff, but in combination with the other instructions given in number 2 above.
+If you're not the PR maker, just do the same basic stuff, but in combination with the other instructions given in number 2 in [Merge conflicts](#merge-conflicts).
 
-### I change a file by mistake
+### I changed a file by mistake
 
 It sounds a bit weird, but:
 1. Go to the branch of the PR.
@@ -162,3 +167,14 @@ It sounds a bit weird, but:
 7. Push the changes to the PR.
 
 Based off of https://stackoverflow.com/a/215731
+
+### I changed my dev branch by mistake
+
+This will change the history of your dev branch, but since it's supposed to always match up with our repo's dev branch anyway, it shouldn't matter.
+
+1. If you have changes on dev that you want to save, just
+   1. Check out a new branch: `git checkout -b branch-named-for-the-changes-you-want-to-make
+   2. Checkout dev again: `git checkout dev`
+2. `git fetch your-name-for-the-cfb-online-repo-link dev`
+3. `git reset --hard your-name-for-the-cfb-online-repo-link/dev` (note the '/' in there just before dev)
+4. That's it!
