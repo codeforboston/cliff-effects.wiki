@@ -29,23 +29,23 @@ The [Stronger Guidelines](#some-stronger-guidelines) are things we really want t
 ### Regular Table of Contents
 
 1. [PR Makers](#pr-makers)
-   1. [[WIP] - PR early and often](#-wip----pr-early-and-often)
+   1. [[WIP] - PR early and often](#wip---pr-early-and-often)
    1. [Ask for reviewers](#ask-for-reviewers)
-   1. [Connect your work to issues (automatically)](#connect-your-work-to-issues--automatically-)
-   1. [Connect your work to issues (manually)](#connect-your-work-to-issues--manually-)
+   1. [Connect your work to issues (automatically)](#connect-your-work-to-issues-automatically)
+   1. [Connect your work to issues (manually)](#connect-your-work-to-issues-manually)
    1. [Labels and projects](#labels-and-projects)
 1. [PR Reviewers](#pr-reviewers)
-   1. [Notice what's already going on](#notice-what-s-already-going-on)
-   1. [Do actually review the PR](#do-actually-review-the-PR)
+   1. [Notice what's already going on](#notice-whats-already-going-on)
+   1. [Do actually review the PR](#do-actually-review-the-pr)
    1. [Say yes more than you say no](#say-yes-more-than-you-say-no)
-   1. [When should I merge?](#when-should-I-merge-)
+   1. [When should I merge](#when-should-i-merge)
    1. [Avoid blocking](#avoid-blocking)
-   1. [Don't approve, request changes for, or merge a WIP](#don-t-approve--request-changes-for--or-merge-a-WIP)
+   1. [Don't approve, request changes for, or merge a WIP](#dont-approve-request-changes-for-or-merge-a-wip)
    1. [Travis tests](#travis-tests)
    1. [The PR maker disappears](#the-pr-maker-disappears)
-   1. [I like the PR, but there's more I want to talk about](#i-like-the-pr--but-there-s-more-I-want-to-talk-about)
+   1. [I like the PR, but there's more I want to talk about](#i-like-the-pr-but-theres-more-i-want-to-talk-about)
    1. [Labels and projects](#labels-and-projects)
-   1. [Do I have to be requested?](#do-I-have-to-be-requested-)
+   1. [Do I have to be requested?](#do-i-have-to-be-requested)
 1. [PR Mergers](#pr-mergers)
    1. [When to merge](#when-to-merge)
    1. [When not to merge](#when-not-to-merge)
@@ -106,7 +106,6 @@ If you're a [collaborator](https://help.github.com/articles/inviting-collaborato
 Not that this has been a problem, but let's put it in words that all contributions are welcome and should be encouraged. If you don't object to what it does, then approve it. If you don't love it, but you're willing to compromise, it's good. If you don't like what it does, or if it has some serious problems, have a respectful conversation about it. Try to assume good intentions from everyone involved.
 
 ### When should I merge?
-
 See the stuff about [merging](#pr-mergers). If you don't want it to be merged yet, whatever it is, don't approve it and request that others hold off too.
 
 ### Avoid blocking
