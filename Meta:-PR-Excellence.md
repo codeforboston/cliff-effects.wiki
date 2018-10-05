@@ -21,7 +21,7 @@ The [Stronger Guidelines](#some-stronger-guidelines) are things we really want t
 
 ### Table of Contents for 'Everyone' Section
 
-[Everyone](everyone)
+[Everyone](#everyone)
 1. [Merge conflicts](#merge-conflicts)
 2. [I changed a file by mistake](#i-changed-a-file-by-mistake)
 3. [I changed my dev branch by mistake](#i-changed-my-dev-branch-by-mistake)
