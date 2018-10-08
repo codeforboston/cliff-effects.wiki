@@ -33,7 +33,7 @@ Using in-code commenting to generate docs is for internal documentation. It's th
 ## In-Code Cons
 
 ### Quickly Out-of-date
-This is the argument I've heard most often - they'll go out of date really fast. For a counter arguments, see previous notes about [updating](#updating) above.
+This is the argument I've heard most often - they'll go out of date really fast. For counter arguments, see previous notes about [updating](#updating) above.
 
 ### Write clear code instead
 Code should be its own documentation. You should write code clearly enough that no further documentation is needed. Counter arguments:
