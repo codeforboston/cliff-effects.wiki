@@ -64,7 +64,7 @@ When you're ready for your PR to be reviewed and judged, remove the [WIP] from t
 
 ### Ask for reviewers
 
-If you're a [collaborator](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/) and your ready for your PR to be judged, make sure you're in the 'Conversation' tab and look in the right column of the PR at the top. You should see 'Reviewers' there. Click on the gear icon to add **at least two reviewers** to your PR. Right now (09/21/18), @ethanbb, @wacii, @knod, and @pporfilio are all good bets. Only collaborators can be reviewers.
+If you're a [collaborator](https://help.github.com/articles/inviting-collaborators-to-a-personal-repository/) and your ready for your PR to be judged, make sure you're in the 'Conversation' tab and look in the right column of the PR at the top. You should see 'Reviewers' there. Click on the gear icon to add **at least two reviewers** to your PR. Right now (09/21/18), @ethanbb, @wacii, @knod, and @pporfilio are all good bets. Only the GitHub repo's set 'collaborators' can be reviewers.
 
 **NOTE:** We're all volunteers and reviews might take a while to come in. If we take too long, do feel free to ping us with a comment in the PR or a message on Slack.
 
