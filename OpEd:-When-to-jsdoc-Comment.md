@@ -1,6 +1,6 @@
 **WARNING:** Until someone else says so, the only person who's behind what's written here is @knod.
 
-_If you're wondering why we generate some of the docs instead of writing them all by hand, skip to [Purpose of In-Code Docs](#purpose-of-in-code-docs)_
+_If you're wondering why we generate some of the docs instead of writing them all by hand, skip to [Purpose of In-Code Docs](#purpose-of-in-code-docs)_.
 
 # What's the Right Type of Comment
 
