@@ -3,7 +3,7 @@ _For PR [makers](#pr-makers), [reviewers](#pr-reviewers), [mergers](#pr-mergers)
 
 The [Stronger Guidelines](#some-stronger-guidelines) are things we really want to stick to. Anything else would be greatly appreciated.
 
-**PR** stands for 'pull request'. Person 1 has a branch. They're asking (requesting) person 2 to `pull` those changes into a different branch. The new branch might be on a fork, just a different repo, or a different branch on the same repo.
+**PR** stands for 'pull request'. Person 1 has a branch. They're asking (requesting) person 2 to `git pull` and merge those changes into a different branch. This 'different branch' might be on a fork, just a different repo, or a different branch on the same repo.
 
 **NOTE:** The UI this doc describes is from 09/21/18.
 
