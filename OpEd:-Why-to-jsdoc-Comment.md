@@ -28,7 +28,7 @@ At least some folks have seen that people generally don't read documentation whe
 
 ## Purpose of In-Code Docs
 
-Using in-code commenting to generate docs is for internal documentation. It's there to tell an active coder what some code does, how it works, and any unexpected behavior to watch out for. There are other reasons. See the guide on [when to use jsdoc comments](https://github.com/codeforboston/cliff-effects/wiki/Guide:-When-to-jsdoc-Comment) above.
+Using in-code commenting to generate docs is for internal documentation. It's there to tell an active coder what some code does, how it works, and any unexpected behavior to watch out for. There are other reasons. See the guide on [when to use jsdoc comments](https://github.com/codeforboston/cliff-effects/wiki/Guide:-When-to-jsdoc-Comment).
 
 ## In-Code Cons
 
