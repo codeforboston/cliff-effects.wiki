@@ -1,4 +1,6 @@
-We're using JSDoc (the [syntax](http://usejsdoc.org/) and the [package](https://www.npmjs.com/package/jsdoc)) to generate documentation for our app from comments. Here are some guidelines to get started:
+_Note: If you're trying to figure out **when** to write documentation comments, see the [when to comment guide](https://github.com/codeforboston/cliff-effects/wiki/Guide:-When-to-jsdoc-Comment)._
+
+We're using JSDoc (the [syntax](http://usejsdoc.org/) and the [package](https://www.npmjs.com/package/jsdoc)) to generate _inward-facing_ documentation for our app from comments. We're also using it to write handcrafted docs as well, but that's a different thing. Here are some guidelines to get started writing documentation comments:
 
 * See [App.js](https://github.com/codeforboston/cliff-effects/tree/dev/src/App.js) for an example of a documented React component.
 
