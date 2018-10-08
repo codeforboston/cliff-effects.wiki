@@ -12,7 +12,7 @@ The [Stronger Guidelines](#some-stronger-guidelines) are things we really want t
 1. If no one who can review a PR has been around for a couple of weeks, or some other extreme situation comes up, anyone can merge a PR.
 2. Unless changes are requested, one approval means the PR maker can merge their own PR.
 3. Unless changes are requested, two approvals means anyone can merge a PR.
-4. Don't review or merge [WIP] PRs.
+4. Don't review or merge [WIP] PRs, though you can comment if the PR maker wants input.
 5. If there's a conversation going on in the PR that's been active sometime in the past week, please let that conversation play out before approving. If you're willing, go ahead and add your thoughts to that conversation.
 
 
