@@ -17,7 +17,7 @@ The client puts in their information. Valid answers ([see the definition of vali
 3. The answer doesn't get stored at that point. First we make sure the answer is valid. If it's valid, it's stored. If not, the user is still allowed to put in the data, but they're given feedback and the data is thrown out as soon as the user clicks out of that question. It's replaced by the most recent valid answer.
 4. Valid answers are stored in the `client` object.
 5. The last form section sends the client data to the calculation logic.
-6. The calculation manager make a copy of the `client` object. It then applies the calculations one by one, in the right order. Each calculation changes (mutates) the client object so that the new values affect the next calculations in the right way.
+6. The calculation manager makes a copy of the `client` object. It then makes uses the data to make calculation. If the benefit needs to, it makes changes to that data so that new values can affect the next benefit's calculations. That's done in a very specific order so that each benefit has the right information it needs.
 7. The results come back and the output is shown to the user.
 
 
