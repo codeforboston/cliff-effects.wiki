@@ -5,7 +5,7 @@ _If you're wondering why we generate some of the docs instead of writing them al
 # What's the Right Type of Comment
 
 ## When to Make a jsdoc Comment
-_'Futre coders' are either us in the future, or other people who read through the code or take on the project._
+_'Future coders' are either us in the future, or other people who read through the code or take on the project._
 
 1. It isn't super easy to tell what a class or function is doing and/or how to use it.
 1. Major code structures - it's the kind of thing you'd export or it's something like a method of a class.
