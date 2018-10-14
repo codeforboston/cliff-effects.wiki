@@ -11,10 +11,10 @@ Our goals are to:
 1. Empower folks to have ownership in the project.
 2. Reduce the bus factor. Where possible, no one person should be the sole holder of knowledge or skill for any critical aspect of the project.
 
-## Terms and Conditions (overview)
+## Terms (and Conditions)
 - **Instigator:** _Does not require knowledge of code or codebase._ Keep the meeting moving, long discussions are for breakout. If you don't have an answer, ask if someone else does.
-- **Renderer:** Does or delegates these things: Reserve the room, set up conference call stuff. Also, they write on the whiteboard ([see template](#the-whiteboard)).
-- **Jumper:** talks to new folks when they come in from orientation ([see Scripted Derailment](#scripted-derailment)). Must be able to ask for help. Also, knowledge of project helps.
+- **Renderer:** Does or delegates these things: Reserve the room, set up conference call stuff. Also, they write on the whiteboard ([see template](#the-whiteboard-renderer)).
+- **Jumper:** talks to new folks when [at orientation](#orientation-jumper). Must be able to ask for help. Knowledge of project helps.
 - **Alert system:** On Saturday, prompts folks to write meeting items in Slack. Example:
 ```
 @cliffeffects: To keep things moving at the start of the meeting, please respond to this message in the thread:
@@ -28,17 +28,17 @@ Our goals are to:
 - **Breakout:** Individual/paired work time.
 - **ryh:** raise your hand.
 
-## Pre-CfB-Announcements
+## Pre-CfB-Announcements (Jumper, Renderer, Instigator)
 1. **Jumper:** Make sure you can get an alert from Slack about when to go to the orientation room.
 1. **Renderer (do or delegate):** Reserve room (via the screen by the room's door).
 1. **Renderer (do or delegate):** Prep conference calling computers. Maybe hide them under the table.
 1. **Renderer (do or delegate):** Prep whiteboard with ([template](#the-whiteboard))?
 1. **Instigator:** Quickly look at github issues/PRs/Projects, Slack pre-meeting thread, etc, to get a handle on the state of the project.
 
-## CfB Annoucements
+## CfB Annoucements (Instigator)
 1. **Instigator:** Make announcement with [this script](https://github.com/codeforboston/cliff-effects/wiki/CfB-Announcement).
 
-## The Cage
+## The Cage (Instigator)
 _The main focus is setting stuff up for breakout, when people can talk about stuff in more detail_
 
 1. **Instigator:** As people come in tell them, `If you want to work on stuff instead of doing the meeting, go ahead and sit at <that end of the table>`.
@@ -69,7 +69,7 @@ When you get to the room, try to see if people can take a momentary break. Go ar
 
 ### Onboarding
 
-tl;dr Discover their goals, see where they can fit, get them connected on Slack, and get them set up to try the demo or get the project. If they have questions you can't answer, or there's something you don't know how to do, note it down and ask the rest group for help later. The instigator could be useful in finding folks to help. More details:
+**tl;dr** Discover their goals, see where they can fit, get them connected on Slack, and get them set up to try the demo or get the project. If they have questions you can't answer, or there's something you don't know how to do, note it down and ask the rest group for help later. The instigator could be useful in finding folks to help. More details:
 
 1. Start with, `First, if this project isn't a great fit, no worries at all, there's plenty to do at Code for Boston. If you end up not working on it anymore, no guilt, just let us know. It helps us keep this project on track.`
 1. `Do you understand what a cliff effect is and what the project is about?` If not, engage.
@@ -79,7 +79,7 @@ tl;dr Discover their goals, see where they can fit, get them connected on Slack,
 1. If all is good, `Great! Let me know if you run into any obstacles.`
 1. Go about your business.
 
-## The Whiteboard
+## The Whiteboard (Renderer)
 _(pic needed?)_
 
 ```
