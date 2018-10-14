@@ -19,7 +19,7 @@ Our goals are to:
 ```
 @cliffeffects: To keep things moving at the start of the meeting, please respond to this message in the thread:
 1. Breakout action items you're already set up to do
-2. Breakout discussion items you'd like other people's input on
+2. Breakout discussion items you'd like other people's minds on
 3. If you got to work on anything during the week, that goes here (no shade thrown, it's just so people can keep up to date about what's been going on)
 4. If you did other fun stuff this week, that goes here
 ```
