@@ -32,7 +32,7 @@ Our goals are to:
 1. **Jumper:** Make sure you can get an alert from Slack about when to go to the orientation room.
 1. **Renderer (do or delegate):** Reserve room (via the screen by the room's door).
 1. **Renderer (do or delegate):** Prep conference calling computers. Maybe hide them under the table.
-1. **Renderer (do or delegate):** Prep whiteboard with ([template](#the-whiteboard))?
+1. **Renderer (do or delegate):** Prep whiteboard with ([template](#the-whiteboard-renderer))?
 1. **Instigator:** Quickly look at github issues/PRs/Projects, Slack pre-meeting thread, etc, to get a handle on the state of the project.
 
 ## CfB Annoucements (Instigator)
