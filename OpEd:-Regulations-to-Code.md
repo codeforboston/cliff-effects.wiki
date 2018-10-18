@@ -70,10 +70,10 @@ Naming a thing gives you power over it! It also makes the code more readable in 
 
 ```js
 // do
-let categoricallyEligible = reg273.2.j(household);
+let categoricallyEligible = reg273_2.j(household);
 if (categoricallyEligible) {...}
 // instead of
-if (reg273.2.j(household)) {...}`
+if (reg273_2.j(household)) {...}`
 ```
 
 **Don't:** shorten names.
