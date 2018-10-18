@@ -1,6 +1,6 @@
-# The Mimic Paradigm, a Guidance Doc
+# The Shadow Paradigm, a Guidance Doc
 
-**tl;dr:** The paradigm of the code doesn't matter - the code should reflect the abstractions of the regulations it represents. There are other thoughts on guidance lower down, but that's the main idea we're trying out. Feel free to jam on this idea in your own way.
+**tl;dr:** The paradigm of the code doesn't matter - the code should reflect/shadow the abstractions of the regulations it represents. There are other thoughts on guidance lower down, but that's the main idea we're trying out. Feel free to jam on this idea in your own way.
 
 ## Other principles tl;dr
 We should try to...
