@@ -93,11 +93,11 @@ let catElg;
 **Don't:** switch naming conventions mid-stream. If we use PascalCase, stick to that. If it's camelCase, that's the only case to use.
 
 
-### Be specific
+### Meaningful
 
-**Do:** come up with unique and descriptive names, not general or generic ones.
+**Do:** come up with unique, descriptive, and meaningful names, not general or generic ones.
 
-_Example 1:_ `for (let i...)` should not happen. `for (let memberNumber...)` seems more readable.
+_Example 1:_ `for (let i...)` probably should not happen. `for (let memberNumber...)` seems more readable.
 
 _Example 2:_ Something like `startDate` might end up getting us in trouble. `householdWithChildrenStartDate` might be more useful.
 
