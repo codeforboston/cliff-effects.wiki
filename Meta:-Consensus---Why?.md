@@ -1,6 +1,6 @@
 Why does our group make decisions by consensus? Why not plurality voting? Why not a dictatorship? Consensus takes _so much longer_.
 
-Just to be clear, it's actually not by a formal definition of consensus that I've found. No votes taken and such?
+Just to be clear, it's actually not by a formal definition of consensus that I've found. No votes taken and such.
 
 ## Not a Dictatorship
 
