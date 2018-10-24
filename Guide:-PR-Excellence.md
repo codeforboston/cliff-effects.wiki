@@ -29,6 +29,7 @@ The [Stronger Guidelines](#some-stronger-guidelines) are things we really want t
 ### Regular Table of Contents
 
 1. [PR Makers](#pr-makers)
+   1. [One purpose](#one-purpose-per-pr)
    1. [[WIP] - PR early and often](#wip---pr-early-and-often)
    1. [Ask for reviewers](#ask-for-reviewers)
    1. [Connect your work to issues (automatically)](#connect-your-work-to-issues-automatically)
@@ -55,6 +56,10 @@ The [Stronger Guidelines](#some-stronger-guidelines) are things we really want t
 
 
 ## PR Makers
+
+### One purpose per PR
+
+Keep your PR focused on one thing. Don't change anything unrelated to your one purpose. If you're changing the color of a button, don't start fixing spelling mistakes. We all do it by accident sometimes, so just do your best.
 
 ### [WIP] - PR early and often
 
