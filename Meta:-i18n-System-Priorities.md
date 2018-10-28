@@ -7,5 +7,6 @@ A question that's come up a few times already is whether we should use an i18n l
 3. Allow interpolation of translations with contents we want to keep steady. E.g. changing the text of a link without changing the url or including a heart icon.
 4. Allow us to substitute English when there's no translation available.
 5. Allow us to add a `lang` attribute to each snippet that matches up with the text being used for it.
-6. Allow us to version our snippets in their files. Yes, this part is a bit harder to understand (and explain). For now, if you want to know more, just talk to us about it.
-7. Allow us to keep the property names the same in the code itself so it's easier to maintain.
+6. Versions
+   1. Allow us to version our snippets in their files. Yes, this part is a bit harder to understand (and explain). For now, if you want to know more, just talk to us about it. Example: `name_v2`
+   1. Don't let version numbers interfere with the code. In the components themselves, have the names stay the same so that when a translator changes the version number, the component code doesn't need to be updated. Example: `snippets.i_name`.
