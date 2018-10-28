@@ -1,0 +1,10 @@
+_What do we need and/or want out of a translation/internationalization (i18n) system? A work in progress._
+
+A question that's come up a few times already is whether we should use an i18n library for translating/internationalizing. Our list of priorities is why we haven't done it so far. Very briefly, in no particular order, and possibly incomplete:
+
+1. Make it easy for non-coder translators to know what to do as easily as possible (which we do with the google docs).
+2. Make it js-object-like to use in the code.
+3. Allow interpolation of translations with contents we want to keep steady. E.g. changing the text of a link without changing the url or including a heart icon.
+4. Allow us to substitute English when there's no translation available.
+5. Allow us to add a `lang` attribute to each snippet that matches up with the text being used for it.
+6. Allow us to version our snippets in their files, but keep the property names the same in the code itself so it's easier to maintain.
