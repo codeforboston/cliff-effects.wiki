@@ -15,7 +15,7 @@ Our goals are to:
 - **Instigator:** _Does not require knowledge of code or codebase._ Keep the meeting moving, long discussions are for breakout. If you don't have an answer, ask if someone else does.
 - **Renderer:** Does or delegates these things: Reserve the room, set up conference call stuff. Also, they write on the whiteboard ([see template](#the-whiteboard-renderer)).
 - **Jumper:** talks to new folks when [at orientation](#orientation-jumper). Must be able to ask for help. Knowledge of project helps.
-- **Alert system:** On Saturday, prompts folks to write meeting items in Slack. Example:
+- **Siren:** On Saturday, prompts folks to write meeting items in Slack. Example:
 ```
 @cliffeffects: To keep things moving at the start of the meeting, please respond to this message in the thread:
 1. Breakout action items you're already set up to do
@@ -49,7 +49,7 @@ _The main focus is setting stuff up for breakout, when people can talk about stu
    2. `Anyone who has *nothing* more to add to the meeting, ryh,` then do the same thing with what people bring up.
    3. [New feature, to be tested] Always a breakout item: This week's instigator talks to next week's instigator about how to be an instigator and what worked and didn't work about this meeting. You can do it now, or set up a time for later. Share link to this wiki page.
    4. [New feature, to be tested] Always a breakout item, though for after new people come in: This week's Jumper goes over role with next week's Jumper.
-   5. [Same] Same for Alert System and Renderer.
+   5. [Same] Same for Siren and Renderer.
 5. **Instigator:** Prompt group to discuss group items.
 6. **Instigator:** `Everyone who *isn't* blocked by anything, ryh.` Make blocks into breakout items and see if someone can help.
 7. **Instigator:** `Everyone who has something to do during breakout, ryh.` For those who don't have anything, see if they can pair up with another person, if they need to pair up with someone to do something they want to do, or if anyone can figure out some other way the person can help.
@@ -87,5 +87,5 @@ Next Week:              Breakout:
 Instigator:             - Meeting role debriefs <names>
 Jumper:                 - Item name (names of those interested)
 Renderer:               - etc.
-Alert System:
+Siren:
 ```
