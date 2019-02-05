@@ -1,11 +1,5 @@
 # Announcement
-Hi, I'm ____ with Cliff Effects. Today we hope to work on some or all of:
-
-- UX/UI
-- Translation
-- Testing
-- Architecture
-- Regulation validation and process
+Hi, I'm ____ with Cliff Effects. Today we're not looking for new members, unfortunately. We'll be focused on strategizing about connections with partners.
 
 ---------------------
 
