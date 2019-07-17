@@ -3,7 +3,7 @@
 ## Table of Contents
 - [Summary for advanced readers](#tldr-for-the-advanced-reader)
 - [Slightly longer short version](#slightly-longer-short-version)
-- [Most detailed version](#you-talkin-to-me)
+- [Detailed step-by-step](#you-talkin-to-me)
 
 ## What's the Point?
 
@@ -37,7 +37,7 @@ First make an upstream remote to this repo. We'll call it 'cfb' here.
 
 ## You Talkin' To Me?
 
-This lower section is written with less experienced git'ers in mind, so it will say not to do certain things and will exclude some unnecessary options. If you know what you're doing, feel free to use your judgement.
+This lower section is written with less experienced git'ers in mind, so it will say not to do certain things and will exclude some unnecessary options. If you feel especially confident about something, feel free to use your judgement.
 
 ## Assumptions
 
