@@ -14,7 +14,7 @@ Our goals are to:
 ## Terms (and Conditions)
 - **Instigator:** _Does not require knowledge of code or codebase._ Keep the meeting moving, long discussions are for breakout. If you don't have an answer, ask if someone else does.
 - **Renderer:** Does or delegates these things: Reserve the room, set up conference call stuff. Also, they write on the whiteboard ([see template](#the-whiteboard-renderer)). They count as the **Scribe** for the full group meeting.
-- **Scribe:** Keeps track (notes and pics) of what their breakout group is doing and adds that to the google drive.
+- **Scribe:** Keeps track (notes and pics) of what their breakout group is doing and adds that to the google drive 'Meeting Notes' doc (in the shared folder that is pinned to the Slack channel).
 - **Jumper:** talks to new folks when [at orientation](#orientation-jumper). Must be able to ask for help. Knowledge of project helps.
 - **Siren:** On Saturday, prompts folks to write meeting items in Slack. Example:
 ```
